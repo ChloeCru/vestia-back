@@ -21,11 +21,13 @@ def sql_array(values: list[str]) -> str:
 
 
 def style_sql(style: dict, style_id: str, sort_order: int) -> str:
+    trend = style.get("trend_score", 50)
+    ages = style.get("age_ranges", ["18-25", "26-35", "36+"])
     lines = [
-        "insert into public.styles (id, slug, name, gender, description, vibe_keywords, palette, icon_emoji, sort_order) values ("
+        "insert into public.styles (id, slug, name, gender, description, vibe_keywords, palette, icon_emoji, sort_order, trend_score, age_ranges) values ("
         f"{sql_str(style_id)}, {sql_str(style['slug'])}, {sql_str(style['name'])}, {sql_str(style['gender'])}, "
         f"{sql_str(style['description'])}, {sql_array(style['vibe_keywords'])}, {sql_array(style['palette'])}, "
-        f"{sql_str(style.get('icon_emoji', ''))}, {sort_order});"
+        f"{sql_str(style.get('icon_emoji', ''))}, {sort_order}, {trend}, {sql_array(ages)});"
     ]
     values = []
     for position, piece in enumerate(style["key_pieces"]):

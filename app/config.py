@@ -10,6 +10,9 @@ class Settings(BaseSettings):
     supabase_anon_key: str
     gemini_api_key: str = ""
     gemini_model: str = "gemini-2.5-flash"
+    pinterest_app_id: str = ""
+    pinterest_app_secret: str = ""
+    pinterest_redirect_uri: str = "http://localhost:8000/pinterest/callback"
 
 
 @lru_cache
