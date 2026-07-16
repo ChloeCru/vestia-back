@@ -14,12 +14,20 @@ URL = "https://api.hm.com/search-services/v1/fr_FR/search/resultpage"
 
 @adapter("hm")
 async def search_hm(client: httpx.AsyncClient, query: str, limit: int) -> list[dict]:
-    res = await client.get(
-        URL,
-        params={"query": query, "page": 1, "pageSize": max(limit, 12), "touchPoint": "DESKTOP"},
-    )
-    res.raise_for_status()
-    hits = res.json().get("searchHits", {}).get("productList", []) or []
+    hits = await _hits(client, query, limit)
+    if not hits:
+        # La recherche H&M est stricte : requête longue → 0 hit. On simplifie
+        # progressivement en gardant la tête de la pièce (« baby tee imprimé
+        # papillon femme » → « baby tee femme » → « baby femme »).
+        tokens = query.split()
+        gender = [t for t in tokens if t in ("femme", "homme")]
+        core = [t for t in tokens if t not in ("femme", "homme")]
+        for keep in (2, 1):
+            simplified = " ".join(core[:keep] + gender)
+            if simplified and simplified != query:
+                hits = await _hits(client, simplified, limit)
+                if hits:
+                    break
     products = []
     for hit in hits:
         prices = {p.get("priceType"): p.get("price") for p in hit.get("prices", [])}
@@ -39,3 +47,12 @@ async def search_hm(client: httpx.AsyncClient, query: str, limit: int) -> list[d
             }
         )
     return products
+
+
+async def _hits(client: httpx.AsyncClient, query: str, limit: int) -> list[dict]:
+    res = await client.get(
+        URL,
+        params={"query": query, "page": 1, "pageSize": max(limit, 12), "touchPoint": "DESKTOP"},
+    )
+    res.raise_for_status()
+    return res.json().get("searchHits", {}).get("productList", []) or []
