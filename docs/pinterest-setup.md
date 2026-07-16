@@ -1,22 +1,40 @@
 # Connexion Pinterest — mise en place (une fois)
 
-L'app utilise l'API officielle Pinterest v5 avec OAuth : tu connectes ton compte dans Vestia,
-et l'app lit tes épingles (créées + enregistrées). Le secret reste dans le `.env` du back.
+Vestia utilise l'API officielle Pinterest v5. Deux modes de connexion sont implémentés :
 
-## Ce que tu dois faire à la main (~15 min + délai de review Pinterest)
+- **Connexion directe** (`client_credentials`) : le bouton « Connecter Pinterest » essaie
+  d'abord ce grant — token au nom du **propriétaire de l'app** (toi), sans navigateur,
+  renouvelé automatiquement à l'expiration (30 j). C'est le chemin idéal pour un usage perso.
+- **OAuth navigateur** (repli automatique) : autorisation sur pinterest.com → retour dans
+  l'app par deep link (ou code à coller). Access token 30 j + refresh token 60 j renouvelé
+  indéfiniment par le back (« continuous refresh », automatique pour les apps créées après
+  le 25/09/2025).
+
+Sources : doc officielle `getting-started/connect-app`, `set-up-authentication-and-authorization`,
+`key-concepts/access-tiers` (vérifiées le 16/07/2026).
+
+## Ce que tu dois faire à la main (~15 min + ~1 jour ouvré de review)
 
 1. **Compte business** : l'app développeur doit appartenir à un compte business.
-   Deux options : convertir ton compte perso (réversible, tes épingles restent), ou créer un
-   compte business **lié** à ton perso (« profil professionnel ») — recommandé.
-2. **Créer l'app** : https://developers.pinterest.com → My apps → *Connect app*.
-   Renseigne une URL de privacy policy : il faut juste une URL valide qui t'appartient
-   (une page GitHub Pages fait l'affaire pour un usage perso).
-3. **Trial access** : demande le *trial* (formulaire court, review « chaque jour ouvré »,
-   réponse par mail). Trial = 1000 requêtes/jour, lecture en production OK — largement assez.
-4. **Redirect URIs** : dans la config de l'app Pinterest, ajoute EXACTEMENT :
-   - `http://localhost:8000/pinterest/callback` (dev)
-   - plus tard, quand le back sera hébergé : `https://<ton-domaine>/pinterest/callback`
-5. **Credentials** : copie l'App ID et l'App secret dans `vestia-back/.env` :
+   Recommandé : créer un **profil professionnel lié** à ton compte perso (réversible,
+   ton compte perso n'est pas modifié). Vérifie l'email du compte.
+2. **Privacy policy** : URL valide et **accessible** qui t'appartient (page GitHub Pages
+   suffit). ⚠️ C'est la cause n°1 de refus du trial (« Politique de confidentialité
+   inaccessible ou inexacte »).
+3. **Créer l'app** : https://developers.pinterest.com → *My apps* → accepter les conditions
+   développeur → *Connect app*. Formulaire : nom « Vestia », description **précise** (cause
+   n°2 de refus : description vague) — ex. « Application personnelle de style vestimentaire :
+   lecture de mes propres épingles et tableaux pour retrouver des vêtements similaires dans
+   mon catalogue. Lecture seule, mono-utilisateur. » + l'URL privacy.
+4. **Review trial** : « reviewed each business day », réponse par mail. Trial = quota
+   journalier par app (lecture en production OK ; seules les *créations* de pins/boards
+   sont limitées au sandbox). En cas de refus : corriger privacy/description et re-soumettre,
+   ou ticket au Help Center.
+5. **Redirect URIs** (My apps → Manage → Configure → Redirect URIs, match EXACT) :
+   - `http://localhost:8000/pinterest/callback` (dev — localhost en http est accepté)
+   - plus tard : `https://<ton-domaine>/pinterest/callback`
+   (Nécessaire seulement pour le mode navigateur — la connexion directe s'en passe.)
+6. **Credentials** : App ID + App secret → `vestia-back/.env` :
    ```
    PINTEREST_APP_ID=...
    PINTEREST_APP_SECRET=...
@@ -25,13 +43,17 @@ et l'app lit tes épingles (créées + enregistrées). Le secret reste dans le `
 
 ## Ensuite, dans l'app
 
-Recherche → « Connecter Pinterest » → le navigateur ouvre l'autorisation Pinterest →
-tu acceptes → retour automatique dans Vestia (ou colle le code affiché si le retour
-automatique échoue). Tes épingles apparaissent dans l'onglet Recherche, un tap = analyse.
+Recherche → « Connecter Pinterest ». La connexion directe se fait en ~1 s si Pinterest
+l'accepte ; sinon le navigateur s'ouvre pour l'autorisation classique.
 
-## Notes techniques
+## Notes techniques (vérifiées dans la doc)
 
-- Access token 30 j, refresh token 60 j renouvelé automatiquement par le back à chaque usage.
-- Tokens stockés dans la table `pinterest_accounts` (RLS : chaque utilisateur ne voit que les siens).
-- En trial, seul le compte propriétaire de l'app est garanti connectable — parfait pour un usage perso.
-- Limite : ~1000 requêtes/jour ; l'app en fait 1-2 par ouverture de l'onglet.
+- Échange de token : `POST https://api.pinterest.com/v5/oauth/token`, Basic auth
+  `app_id:app_secret`, body form-urlencoded.
+- Scopes lecture : `boards:read`, `pins:read`, `user_accounts:read`
+  (le grant client_credentials donne d'office `boards:read`, `pins:read`).
+- `GET /v5/pins` = épingles créées **et** enregistrées (les saves ont `parent_pin_id`).
+  Images servies en 4 tailles (150x150, 400x300, 600x, 1200x).
+- Tokens stockés dans `pinterest_accounts` (RLS par utilisateur).
+- Sandbox dispo en remplaçant `api.pinterest.com` par `api-sandbox.pinterest.com`.
+- Upgrade en Standard access (inutile ici) : demande + vidéo de démo du flux OAuth.

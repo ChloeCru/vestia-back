@@ -89,6 +89,42 @@ def callback(code: str = "", state: str = "", error: str = ""):
     )
 
 
+@router.post("/connect-owner")
+async def connect_owner(client: Client = Depends(get_user_client)):
+    """Connexion directe SANS navigateur via le grant client_credentials :
+    le token (préfixe pinc, 30 j, scopes boards:read+pins:read) agit au nom du
+    PROPRIÉTAIRE de l'app Pinterest — parfait pour un usage perso mono-compte.
+    Pas de refresh token : on re-demande un grant à l'expiration (_fresh_token)."""
+    settings = _oauth_config()
+    tokens, username = await _client_credentials_grant(settings)
+    _store_tokens(client, tokens, username, clear_refresh=True)
+    return {"connected": True, "username": username, "mode": "owner"}
+
+
+async def _client_credentials_grant(settings) -> tuple[dict, str | None]:
+    async with httpx.AsyncClient(timeout=20) as http:
+        res = await http.post(
+            TOKEN_URL,
+            headers={"Authorization": _basic_auth(settings)},
+            data={"grant_type": "client_credentials", "scope": "boards:read,pins:read"},
+        )
+        if res.status_code != 200:
+            raise HTTPException(
+                status_code=422,
+                detail=(
+                    f"Grant client_credentials refusé ({res.status_code}) — "
+                    "utilise la connexion par navigateur."
+                ),
+            )
+        tokens = res.json()
+        user_res = await http.get(
+            f"{API}/user_account",
+            headers={"Authorization": f"Bearer {tokens['access_token']}"},
+        )
+        username = user_res.json().get("username") if user_res.status_code == 200 else None
+    return tokens, username
+
+
 class ConnectRequest(BaseModel):
     code: str
 
@@ -122,7 +158,12 @@ async def connect(body: ConnectRequest, client: Client = Depends(get_user_client
     return {"connected": True, "username": username}
 
 
-def _store_tokens(client: Client, tokens: dict, username: str | None = None):
+def _store_tokens(
+    client: Client,
+    tokens: dict,
+    username: str | None = None,
+    clear_refresh: bool = False,
+):
     expires_at = datetime.now(timezone.utc) + timedelta(
         seconds=int(tokens.get("expires_in", 2_592_000))
     )
@@ -133,6 +174,8 @@ def _store_tokens(client: Client, tokens: dict, username: str | None = None):
     }
     if tokens.get("refresh_token"):
         row["refresh_token"] = tokens["refresh_token"]
+    elif clear_refresh:
+        row["refresh_token"] = None  # mode client_credentials : pas de refresh
     if username:
         row["pinterest_username"] = username
     client.table("pinterest_accounts").upsert(row).execute()
@@ -184,7 +227,13 @@ async def _fresh_token(client: Client, account: dict) -> str:
     if expires_at and expires_at - datetime.now(timezone.utc) > timedelta(minutes=5):
         return account["access_token"]
     if not account.get("refresh_token"):
-        return account["access_token"]  # on tente quand même, 401 géré en aval
+        # Compte connecté en client_credentials : on re-demande un grant.
+        try:
+            tokens, _ = await _client_credentials_grant(_oauth_config())
+        except HTTPException:
+            return account["access_token"]  # on tente l'ancien, 401 géré en aval
+        _store_tokens(client, tokens, clear_refresh=True)
+        return tokens["access_token"]
     settings = _oauth_config()
     async with httpx.AsyncClient(timeout=20) as http:
         res = await http.post(
