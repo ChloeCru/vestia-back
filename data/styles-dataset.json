@@ -135,24 +135,23 @@
      "search_terms": "foulard soie carré femme"
     }
    ],
-   "trend_score": 62,
+   "trend_score": 74,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
+    "26-35"
    ]
   },
   {
    "slug": "parisien-femme",
-   "name": "Parisien",
+   "name": "French Girl",
    "gender": "femme",
    "description": "Le chic effortless de la Parisienne : un blazer d'homme sur un jean brut, une marinière, des cheveux à peine coiffés. L'art de paraître ne pas y avoir pensé, avec une pointe de rouge aux lèvres en guise de bijou.",
    "vibe_keywords": [
     "effortless",
-    "chic",
-    "nonchalance",
-    "féminin",
-    "intemporel"
+    "marinière",
+    "trench",
+    "naturel",
+    "chic décoiffé"
    ],
    "palette": [
     "#0E1428",
@@ -277,165 +276,24 @@
      "search_terms": "béret laine femme"
     }
    ],
-   "trend_score": 72,
+   "trend_score": 64,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
-   ]
-  },
-  {
-   "slug": "casual-chic-femme",
-   "name": "Casual Chic",
-   "gender": "femme",
-   "description": "L'équilibre parfait entre décontraction et sophistication : un tailleur avec des baskets, un jean avec une belle blouse. Le vestiaire polyvalent qui passe du bureau au dîner sans se changer.",
-   "vibe_keywords": [
-    "polyvalent",
-    "équilibre",
-    "moderne",
-    "soigné",
-    "confortable"
-   ],
-   "palette": [
-    "#EDE7DD",
-    "#3D405B",
-    "#A98467",
-    "#FFFFFF",
-    "#212121"
-   ],
-   "icon_emoji": "✨",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Blouse fluide à col lavallière",
-     "colors": [
-      "ivoire",
-      "terracotta"
-     ],
-     "search_terms": "blouse lavallière femme"
-    },
-    {
-     "category": "haut",
-     "item": "T-shirt blanc en coton épais bien coupé",
-     "colors": [
-      "blanc"
-     ],
-     "search_terms": "t-shirt coton épais femme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull fin col roulé",
-     "colors": [
-      "beige",
-      "noir"
-     ],
-     "search_terms": "pull fin col roulé femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon 7/8e à pinces",
-     "colors": [
-      "noir",
-      "camel"
-     ],
-     "search_terms": "pantalon 7/8 pinces femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean slim brut sans délavage",
-     "colors": [
-      "brut"
-     ],
-     "search_terms": "jean slim brut femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe portefeuille midi unie",
-     "colors": [
-      "vert sauge",
-      "noir"
-     ],
-     "search_terms": "robe portefeuille midi femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Blazer cintré non doublé",
-     "colors": [
-      "beige",
-      "marine"
-     ],
-     "search_terms": "blazer cintré femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Manteau peignoir en laine mélangée",
-     "colors": [
-      "camel"
-     ],
-     "search_terms": "manteau peignoir femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Baskets blanches minimalistes en cuir",
-     "colors": [
-      "blanc"
-     ],
-     "search_terms": "baskets cuir blanches femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Bottines chelsea à talon bas",
-     "colors": [
-      "noir",
-      "cognac"
-     ],
-     "search_terms": "bottines chelsea femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac seau en cuir souple",
-     "colors": [
-      "cognac",
-      "noir"
-     ],
-     "search_terms": "sac seau cuir femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Jonc doré et petites puces d'oreilles",
-     "colors": [
-      "doré"
-     ],
-     "search_terms": "bracelet jonc doré femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Ceinture fine en cuir à boucle dorée",
-     "colors": [
-      "cognac",
-      "noir"
-     ],
-     "search_terms": "ceinture fine cuir femme"
-    }
-   ],
-   "trend_score": 74,
-   "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
+    "26-35"
    ]
   },
   {
    "slug": "businesswear-femme",
-   "name": "Businesswear",
+   "name": "Office Siren",
    "gender": "femme",
    "description": "Le power dressing assumé : tailleurs impeccables, lignes nettes et matières qui tombent parfaitement. Une garde-robe pensée pour inspirer confiance en réunion comme en déplacement.",
    "vibe_keywords": [
-    "autorité",
-    "structure",
-    "professionnel",
-    "ambition",
-    "netteté"
+    "corporate",
+    "jupe crayon",
+    "lunettes fines",
+    "tailleur",
+    "sensuel",
+    "90s"
    ],
    "palette": [
     "#1C1C1E",
@@ -552,10 +410,10 @@
      "search_terms": "ceinture cuir femme"
     }
    ],
-   "trend_score": 58,
+   "trend_score": 60,
    "age_ranges": [
-    "26-35",
-    "36+"
+    "18-25",
+    "26-35"
    ]
   },
   {
@@ -693,10 +551,9 @@
      "search_terms": "serre-tête velours femme"
     }
    ],
-   "trend_score": 66,
+   "trend_score": 55,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ]
   },
   {
@@ -836,23 +693,23 @@
      "search_terms": "écharpe laine tartan femme"
     }
    ],
-   "trend_score": 60,
+   "trend_score": 62,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ]
   },
   {
    "slug": "minimaliste-femme",
-   "name": "Minimaliste",
+   "name": "Clean Girl",
    "gender": "femme",
    "description": "Moins de pièces, mieux choisies : lignes pures, tons neutres et zéro logo. La qualité des matières et la précision des coupes font tout le discours. Un vestiaire capsule où chaque pièce va avec toutes les autres.",
    "vibe_keywords": [
-    "épuré",
-    "capsule",
+    "bun plaqué",
     "neutre",
-    "qualité",
-    "essentiel"
+    "frais",
+    "doré discret",
+    "soigné",
+    "sans effort"
    ],
    "palette": [
     "#FFFFFF",
@@ -977,23 +834,24 @@
      "search_terms": "lunettes monture fine femme"
     }
    ],
-   "trend_score": 55,
+   "trend_score": 78,
    "age_ranges": [
-    "26-35",
-    "36+"
+    "18-25",
+    "26-35"
    ]
   },
   {
    "slug": "scandinave-femme",
-   "name": "Scandinave",
+   "name": "Stockholm Style",
    "gender": "femme",
    "description": "Le style venu de Copenhague : superpositions douces, mailles généreuses, couleurs sourdes réveillées par une touche pastel ou acidulée. Fonctionnel sans être ennuyeux, cosy sans être négligé.",
    "vibe_keywords": [
-    "hygge",
+    "scandi",
     "superposition",
-    "fonctionnel",
-    "doux",
-    "nordique"
+    "maille",
+    "écharpe XXL",
+    "déstructuré",
+    "neutre"
    ],
    "palette": [
     "#E9E5E0",
@@ -1120,151 +978,10 @@
      "search_terms": "bonnet laine mérinos femme"
     }
    ],
-   "trend_score": 66,
+   "trend_score": 76,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
-   ]
-  },
-  {
-   "slug": "coastal-femme",
-   "name": "Coastal",
-   "gender": "femme",
-   "description": "L'esprit bord de mer chic : lin froissé, blanc lumineux, bleus délavés et paniers tressés. Une allure vacances perpétuelles, entre marché provençal et ponton des Hamptons.",
-   "vibe_keywords": [
-    "lin",
-    "marin",
-    "estival",
-    "léger",
-    "décontracté"
-   ],
-   "palette": [
-    "#FDFBF7",
-    "#A8C4D4",
-    "#2E4E6B",
-    "#E5D9C3",
-    "#C19A6B"
-   ],
-   "icon_emoji": "⛵",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Chemise en lin blanche oversize",
-     "colors": [
-      "blanc"
-     ],
-     "search_terms": "chemise lin femme"
-    },
-    {
-     "category": "haut",
-     "item": "Top à fines rayures marines",
-     "colors": [
-      "écru",
-      "bleu"
-     ],
-     "search_terms": "top rayures marines femme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull léger en coton à mailles ajourées",
-     "colors": [
-      "écru",
-      "bleu ciel"
-     ],
-     "search_terms": "pull coton ajouré femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon large en lin taille haute",
-     "colors": [
-      "blanc",
-      "sable"
-     ],
-     "search_terms": "pantalon lin large femme"
-    },
-    {
-     "category": "bas",
-     "item": "Short en jean à ourlet brut",
-     "colors": [
-      "bleu délavé"
-     ],
-     "search_terms": "short jean femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe longue en gaze de coton",
-     "colors": [
-      "blanc",
-      "bleu ciel"
-     ],
-     "search_terms": "robe longue gaze coton femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste en jean délavée",
-     "colors": [
-      "bleu clair"
-     ],
-     "search_terms": "veste jean délavée femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Blazer léger en lin",
-     "colors": [
-      "sable",
-      "blanc"
-     ],
-     "search_terms": "blazer lin femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sandales plates en cuir tressé",
-     "colors": [
-      "naturel",
-      "blanc"
-     ],
-     "search_terms": "sandales cuir tressé femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Espadrilles compensées en toile",
-     "colors": [
-      "écru",
-      "rayures"
-     ],
-     "search_terms": "espadrilles compensées femme"
-    },
-    {
-     "category": "sac",
-     "item": "Panier tressé en osier ou raphia",
-     "colors": [
-      "naturel"
-     ],
-     "search_terms": "sac panier osier femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Collier coquillages et créoles dorées",
-     "colors": [
-      "doré",
-      "blanc nacré"
-     ],
-     "search_terms": "collier coquillage femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Chapeau de paille à larges bords",
-     "colors": [
-      "naturel"
-     ],
-     "search_terms": "chapeau paille femme"
-    }
-   ],
-   "trend_score": 68,
-   "age_ranges": [
-    "26-35",
-    "36+"
+    "26-35"
    ]
   },
   {
@@ -1394,11 +1111,10 @@
      "search_terms": "chapeau feutre bord large femme"
     }
    ],
-   "trend_score": 90,
+   "trend_score": 88,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
+    "26-35"
    ]
   },
   {
@@ -1526,153 +1242,9 @@
      "search_terms": "foulard cheveux fleuri femme"
     }
    ],
-   "trend_score": 55,
+   "trend_score": 56,
    "age_ranges": [
-    "18-25",
-    "26-35"
-   ]
-  },
-  {
-   "slug": "romantique-femme",
-   "name": "Romantique",
-   "gender": "femme",
-   "description": "Volants, dentelles, mousselines et roses poudrés : un vestiaire tout en délicatesse qui célèbre le féminin. Les silhouettes flottent, les manches se froncent, la lumière accroche le satin.",
-   "vibe_keywords": [
-    "délicat",
-    "volants",
-    "poudré",
-    "féminin",
-    "vaporeux"
-   ],
-   "palette": [
-    "#F7E6E9",
-    "#DDA0AF",
-    "#FFFFFF",
-    "#B76E79",
-    "#EAD9C6"
-   ],
-   "icon_emoji": "🌹",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Blouse en mousseline à jabot",
-     "colors": [
-      "blanc",
-      "rose poudré"
-     ],
-     "search_terms": "blouse mousseline jabot femme"
-    },
-    {
-     "category": "haut",
-     "item": "Top en dentelle à bretelles",
-     "colors": [
-      "ivoire",
-      "noir"
-     ],
-     "search_terms": "top dentelle femme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull duveteux en mohair",
-     "colors": [
-      "rose pâle",
-      "crème"
-     ],
-     "search_terms": "pull mohair femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jupe midi en satin fluide",
-     "colors": [
-      "champagne",
-      "vieux rose"
-     ],
-     "search_terms": "jupe midi satin femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon large en crêpe fluide",
-     "colors": [
-      "ivoire"
-     ],
-     "search_terms": "pantalon crêpe fluide femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe à fleurs à manches bouffantes",
-     "colors": [
-      "fleurs roses",
-      "lilas"
-     ],
-     "search_terms": "robe manches bouffantes fleurie femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Cardigan orné de perles",
-     "colors": [
-      "crème",
-      "rose"
-     ],
-     "search_terms": "cardigan perles femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Trench léger ceinturé pastel",
-     "colors": [
-      "beige rosé"
-     ],
-     "search_terms": "trench léger pastel femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Escarpins à bride et nœud",
-     "colors": [
-      "nude",
-      "rose"
-     ],
-     "search_terms": "escarpins bride nœud femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Ballerines en satin",
-     "colors": [
-      "rose poudré",
-      "ivoire"
-     ],
-     "search_terms": "ballerines satin femme"
-    },
-    {
-     "category": "sac",
-     "item": "Petit sac à anse chaîne matelassé",
-     "colors": [
-      "rose poudré",
-      "crème"
-     ],
-     "search_terms": "sac matelassé chaîne femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Collier de perles fines et bague fleur",
-     "colors": [
-      "blanc nacré",
-      "doré"
-     ],
-     "search_terms": "collier perles fines femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Ruban de soie pour les cheveux",
-     "colors": [
-      "rose",
-      "ivoire"
-     ],
-     "search_terms": "ruban cheveux soie femme"
-    }
-   ],
-   "trend_score": 76,
-   "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ]
   },
   {
@@ -1682,10 +1254,11 @@
    "description": "L'hyper-féminité assumée version TikTok : nœuds partout, rose bonbon, dentelle et jupes courtes. Un jeu entre l'ingénue et l'espiègle, où chaque détail — chouchou, gloss, socquettes — compte.",
    "vibe_keywords": [
     "nœuds",
+    "dentelle",
+    "rubans",
+    "perles",
     "girly",
-    "espiègle",
-    "rose",
-    "précieux"
+    "romantique"
    ],
    "palette": [
     "#FADCE4",
@@ -1805,145 +1378,9 @@
      "search_terms": "nœud cheveux satin femme"
     }
    ],
-   "trend_score": 70,
+   "trend_score": 84,
    "age_ranges": [
     "18-25"
-   ]
-  },
-  {
-   "slug": "balletcore-femme",
-   "name": "Balletcore",
-   "gender": "femme",
-   "description": "Le vestiaire des studios de danse sorti dans la rue : cache-cœurs, jambières, tulle et ballerines. Des tons chair et poudrés, des matières qui enveloppent, une grâce en mouvement même à l'arrêt.",
-   "vibe_keywords": [
-    "danse",
-    "grâce",
-    "tulle",
-    "poudré",
-    "enveloppant"
-   ],
-   "palette": [
-    "#F5E3E0",
-    "#EFC7C2",
-    "#FFFFFF",
-    "#CBB8C8",
-    "#8E7C8E"
-   ],
-   "icon_emoji": "🩰",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Cache-cœur en maille fine",
-     "colors": [
-      "rose poudré",
-      "blanc"
-     ],
-     "search_terms": "cache-cœur maille femme"
-    },
-    {
-     "category": "haut",
-     "item": "Body à manches longues et dos ouvert",
-     "colors": [
-      "chair",
-      "noir"
-     ],
-     "search_terms": "body manches longues femme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull loose porté épaule dénudée",
-     "colors": [
-      "gris chiné",
-      "rose"
-     ],
-     "search_terms": "pull épaule dénudée femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jupe en tulle mi-longue",
-     "colors": [
-      "rose pâle",
-      "blanc"
-     ],
-     "search_terms": "jupe tulle femme"
-    },
-    {
-     "category": "bas",
-     "item": "Legging côtelé avec jambières en maille",
-     "colors": [
-      "chair",
-      "gris"
-     ],
-     "search_terms": "legging côtelé jambières femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe nuisette en satin superposée sur t-shirt",
-     "colors": [
-      "champagne",
-      "rose"
-     ],
-     "search_terms": "robe nuisette satin femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Gilet court croisé noué à la taille",
-     "colors": [
-      "rose poudré",
-      "écru"
-     ],
-     "search_terms": "gilet croisé noué femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Ballerines à lacets façon pointes",
-     "colors": [
-      "rose ballet",
-      "blanc"
-     ],
-     "search_terms": "ballerines lacets femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Baskets fines en toile pastel",
-     "colors": [
-      "blanc",
-      "rose"
-     ],
-     "search_terms": "baskets toile fines femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac hobo souple porté épaule",
-     "colors": [
-      "blanc cassé",
-      "gris perle"
-     ],
-     "search_terms": "sac hobo souple femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Chaîne fine de cheville et puces nacrées",
-     "colors": [
-      "argenté",
-      "nacré"
-     ],
-     "search_terms": "chaîne cheville fine femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Chouchou en satin et pince chignon",
-     "colors": [
-      "rose",
-      "ivoire"
-     ],
-     "search_terms": "chouchou satin femme"
-    }
-   ],
-   "trend_score": 68,
-   "age_ranges": [
-    "18-25",
-    "26-35"
    ]
   },
   {
@@ -1952,11 +1389,12 @@
    "gender": "femme",
    "description": "Une douceur pastel et duveteuse : mailles moelleuses, cols claudine, jupes tennis et blush aux joues. Un style câlin et lumineux qui assume son côté sucré sans tomber dans le déguisement.",
    "vibe_keywords": [
+    "maille douce",
     "pastel",
-    "moelleux",
-    "doux",
+    "cardigan",
+    "ballerines",
     "lumineux",
-    "sucré"
+    "cosy"
    ],
    "palette": [
     "#FDE2E4",
@@ -2072,7 +1510,7 @@
      "search_terms": "pinces cheveux papillon femme"
     }
    ],
-   "trend_score": 38,
+   "trend_score": 74,
    "age_ranges": [
     "18-25"
    ]
@@ -2215,11 +1653,10 @@
      "search_terms": "lunettes oversize teintées femme"
     }
    ],
-   "trend_score": 82,
+   "trend_score": 70,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
+    "26-35"
    ]
   },
   {
@@ -2358,7 +1795,7 @@
      "search_terms": "lunettes ovales petites femme"
     }
    ],
-   "trend_score": 72,
+   "trend_score": 64,
    "age_ranges": [
     "18-25",
     "26-35"
@@ -2501,146 +1938,7 @@
      "search_terms": "lunettes fines teintées femme"
     }
    ],
-   "trend_score": 72,
-   "age_ranges": [
-    "18-25"
-   ]
-  },
-  {
-   "slug": "e-girl-femme",
-   "name": "E-Girl",
-   "gender": "femme",
-   "description": "L'esthétique née sur les réseaux : jupes plissées à carreaux, collants résille, chaînes et maquillage graphique. Un mix d'anime, de punk et de kawaii sombre, pensé pour l'écran autant que pour la rue.",
-   "vibe_keywords": [
-    "internet",
-    "carreaux",
-    "chaînes",
-    "anime",
-    "alt"
-   ],
-   "palette": [
-    "#0D0D0D",
-    "#B3175E",
-    "#6C2EB9",
-    "#F2F2F2",
-    "#3A3A3A"
-   ],
-   "icon_emoji": "🖤",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "T-shirt oversize sur manches longues rayées",
-     "colors": [
-      "noir",
-      "rayures noir blanc"
-     ],
-     "search_terms": "t-shirt oversize superposé femme"
-    },
-    {
-     "category": "haut",
-     "item": "Crop top à imprimé graphique sombre",
-     "colors": [
-      "noir",
-      "violet"
-     ],
-     "search_terms": "crop top imprimé gothique femme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull rayé bicolore oversize",
-     "colors": [
-      "noir",
-      "rose fuchsia"
-     ],
-     "search_terms": "pull rayé oversize femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jupe plissée à carreaux avec chaîne",
-     "colors": [
-      "carreaux gris",
-      "noir"
-     ],
-     "search_terms": "jupe plissée carreaux chaîne femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon cargo noir à sangles",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "pantalon cargo sangles femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste bomber oversize",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "bomber oversize femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Gilet zippé à capuche oversize",
-     "colors": [
-      "noir",
-      "gris"
-     ],
-     "search_terms": "hoodie zippé oversize femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Bottines plateforme à boucles",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "bottines plateforme boucles femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Baskets montantes en toile",
-     "colors": [
-      "noir",
-      "blanc"
-     ],
-     "search_terms": "baskets montantes toile femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac à dos à chaînes et patchs",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "sac à dos chaînes femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Ras-de-cou clouté et bagues croix",
-     "colors": [
-      "noir",
-      "argenté"
-     ],
-     "search_terms": "collier ras de cou clouté femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Collants résille et ceinture cloutée",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "collants résille femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Bonnet fin porté en arrière",
-     "colors": [
-      "noir",
-      "gris"
-     ],
-     "search_terms": "bonnet fin femme"
-    }
-   ],
-   "trend_score": 32,
+   "trend_score": 66,
    "age_ranges": [
     "18-25"
    ]
@@ -2782,146 +2080,9 @@
      "search_terms": "bonnet slouchy femme"
     }
    ],
-   "trend_score": 66,
+   "trend_score": 58,
    "age_ranges": [
-    "18-25",
-    "26-35"
-   ]
-  },
-  {
-   "slug": "rock-femme",
-   "name": "Rock",
-   "gender": "femme",
-   "description": "Le vestiaire des backstages : perfecto, slim noir, boots à boucles et t-shirt de tournée. Du cuir, du noir, une pointe de léopard — une attitude plus qu'une tenue.",
-   "vibe_keywords": [
-    "cuir",
-    "noir",
-    "attitude",
-    "concert",
-    "électrique"
-   ],
-   "palette": [
-    "#000000",
-    "#2B2B2B",
-    "#7A0C0C",
-    "#C0A062",
-    "#5E5E5E"
-   ],
-   "icon_emoji": "🤘",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "T-shirt de tournée vintage",
-     "colors": [
-      "noir",
-      "gris délavé"
-     ],
-     "search_terms": "t-shirt rock vintage femme"
-    },
-    {
-     "category": "haut",
-     "item": "Débardeur en maille fine à bords francs",
-     "colors": [
-      "noir",
-      "blanc"
-     ],
-     "search_terms": "débardeur fin femme"
-    },
-    {
-     "category": "haut",
-     "item": "Chemise imprimé léopard légère",
-     "colors": [
-      "léopard"
-     ],
-     "search_terms": "chemise léopard femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean slim noir enduit",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "jean slim enduit femme"
-    },
-    {
-     "category": "bas",
-     "item": "Mini-jupe en cuir zippée",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "jupe cuir zippée femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe courte en dentelle noire",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "robe dentelle noire femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Perfecto en cuir à zips asymétriques",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "perfecto zips femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Manteau long noir droit",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "manteau long noir femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Boots à boucles et bout effilé",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "boots boucles femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Bottines à talon western noir",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "bottines western noires femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac à franges et clous en cuir",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "sac cuir clouté femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Bagues argent massives et sautoir croix",
-     "colors": [
-      "argenté"
-     ],
-     "search_terms": "bagues argent massives femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Foulard imprimé bandana et ceinture western",
-     "colors": [
-      "noir",
-      "rouge"
-     ],
-     "search_terms": "bandana ceinture western femme"
-    }
-   ],
-   "trend_score": 72,
-   "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
+    "18-25"
    ]
   },
   {
@@ -3051,10 +2212,9 @@
      "search_terms": "casquette brodée femme"
     }
    ],
-   "trend_score": 64,
+   "trend_score": 60,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ]
   },
   {
@@ -3187,7 +2347,7 @@
      "search_terms": "bob technique femme"
     }
    ],
-   "trend_score": 58,
+   "trend_score": 62,
    "age_ranges": [
     "18-25",
     "26-35"
@@ -3195,15 +2355,16 @@
   },
   {
    "slug": "athleisure-femme",
-   "name": "Athleisure",
+   "name": "Pilates Princess",
    "gender": "femme",
    "description": "Le sport sans la salle : leggings sculptants, brassières portées en top, zip-ups ajustés et sneakers immaculées. Un uniforme confortable et net qui passe du yoga au café sans transition.",
    "vibe_keywords": [
-    "sport",
-    "confort",
-    "seconde peau",
     "wellness",
-    "dynamique"
+    "legging",
+    "zip-up",
+    "matcha",
+    "propre",
+    "tons poudrés"
    ],
    "palette": [
     "#D8CFC7",
@@ -3322,400 +2483,7 @@
      "search_terms": "casquette sport femme"
     }
    ],
-   "trend_score": 70,
-   "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
-   ]
-  },
-  {
-   "slug": "techwear-femme",
-   "name": "Techwear",
-   "gender": "femme",
-   "description": "L'uniforme urbain du futur : noir intégral, tissus techniques imperméables, sangles, zips étanches et poches modulaires. Une silhouette fonctionnelle et graphique, pensée comme une armure de ville.",
-   "vibe_keywords": [
-    "futuriste",
-    "noir",
-    "modulaire",
-    "technique",
-    "urbain"
-   ],
-   "palette": [
-    "#0A0A0A",
-    "#2D2D2D",
-    "#4A4E54",
-    "#748386",
-    "#101820"
-   ],
-   "icon_emoji": "🌐",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "T-shirt technique asymétrique",
-     "colors": [
-      "noir",
-      "gris anthracite"
-     ],
-     "search_terms": "t-shirt technique asymétrique femme"
-    },
-    {
-     "category": "haut",
-     "item": "Sous-couche thermique à zip",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "sous-couche thermique zip femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon cargo technique à sangles",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "pantalon cargo technique femme"
-    },
-    {
-     "category": "bas",
-     "item": "Legging renforcé à empiècements",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "legging empiècements techniques femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste coquille noire à zips étanches",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "veste hardshell noire femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Parka longue technique à capuche ajustable",
-     "colors": [
-      "noir",
-      "gris foncé"
-     ],
-     "search_terms": "parka technique femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sneakers montantes techniques sans lacets",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "sneakers techniques montantes femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Boots imperméables à semelle crantée",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "boots imperméables crantées femme"
-    },
-    {
-     "category": "sac",
-     "item": "Holster de poitrine modulaire",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "sac holster poitrine femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac à dos roll-top étanche",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "sac à dos roll-top femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Chaîne acier mat et bague signet noire",
-     "colors": [
-      "acier",
-      "noir"
-     ],
-     "search_terms": "chaîne acier mat femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Gants techniques et tour de cou",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "tour de cou technique femme"
-    }
-   ],
-   "trend_score": 40,
-   "age_ranges": [
-    "18-25",
-    "26-35"
-   ]
-  },
-  {
-   "slug": "skate-femme",
-   "name": "Skate",
-   "gender": "femme",
-   "description": "Le style skatepark : baggy qui frotte le sol, t-shirt graphique délavé, sweat à capuche et paire de skate shoes usées juste ce qu'il faut. Décontraction totale, poches profondes et zéro effort apparent.",
-   "vibe_keywords": [
-    "skatepark",
-    "baggy",
-    "graphique",
-    "décontracté",
-    "DIY"
-   ],
-   "palette": [
-    "#6B7A5E",
-    "#D9D2C5",
-    "#232323",
-    "#A24936",
-    "#3E5C76"
-   ],
-   "icon_emoji": "🛹",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "T-shirt oversize à graphisme délavé",
-     "colors": [
-      "blanc cassé",
-      "vert délavé"
-     ],
-     "search_terms": "t-shirt skate oversize femme"
-    },
-    {
-     "category": "haut",
-     "item": "Sweat à capuche à logo poitrine",
-     "colors": [
-      "gris chiné",
-      "brun"
-     ],
-     "search_terms": "sweat capuche skate femme"
-    },
-    {
-     "category": "haut",
-     "item": "Chemise à carreaux ouverte sur t-shirt",
-     "colors": [
-      "carreaux bruns"
-     ],
-     "search_terms": "chemise carreaux femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean baggy taille basse effiloché",
-     "colors": [
-      "bleu clair",
-      "beige"
-     ],
-     "search_terms": "jean baggy skate femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon chino large",
-     "colors": [
-      "beige",
-      "brun"
-     ],
-     "search_terms": "chino large femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste workwear en toile",
-     "colors": [
-      "brun",
-      "kaki"
-     ],
-     "search_terms": "veste workwear toile femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Polaire à demi-zip rétro",
-     "colors": [
-      "multicolore",
-      "kaki"
-     ],
-     "search_terms": "polaire demi-zip femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Skate shoes en suède à semelle vulcanisée",
-     "colors": [
-      "noir",
-      "gum"
-     ],
-     "search_terms": "skate shoes suède femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Baskets basses en toile",
-     "colors": [
-      "écru",
-      "marine"
-     ],
-     "search_terms": "baskets basses toile femme"
-    },
-    {
-     "category": "sac",
-     "item": "Tote bag en toile épaisse sérigraphié",
-     "colors": [
-      "écru"
-     ],
-     "search_terms": "tote bag toile épaisse femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Chaîne fine et bagues argentées dépareillées",
-     "colors": [
-      "argenté"
-     ],
-     "search_terms": "bagues argentées dépareillées femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Bonnet court et chaussettes hautes visibles",
-     "colors": [
-      "noir",
-      "blanc"
-     ],
-     "search_terms": "bonnet court femme"
-    }
-   ],
-   "trend_score": 58,
-   "age_ranges": [
-    "18-25"
-   ]
-  },
-  {
-   "slug": "hip-hop-femme",
-   "name": "Hip-Hop",
-   "gender": "femme",
-   "description": "L'héritage du rap game : survêtements coordonnés, bijoux dorés statement, doudounes larges et sneakers de collection. Des proportions généreuses, du logo et une confiance qui se voit de loin.",
-   "vibe_keywords": [
-    "rap",
-    "or",
-    "survêtement",
-    "statement",
-    "confiance"
-   ],
-   "palette": [
-    "#111111",
-    "#D4AF37",
-    "#7B1E1E",
-    "#F5F5F5",
-    "#3B3B98"
-   ],
-   "icon_emoji": "🎤",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Sweat de survêtement coordonné",
-     "colors": [
-      "noir",
-      "bordeaux"
-     ],
-     "search_terms": "survêtement coordonné femme"
-    },
-    {
-     "category": "haut",
-     "item": "Crop top logotypé",
-     "colors": [
-      "blanc",
-      "noir"
-     ],
-     "search_terms": "crop top logo femme"
-    },
-    {
-     "category": "haut",
-     "item": "Maillot de sport oversize porté en robe",
-     "colors": [
-      "bleu",
-      "rouge"
-     ],
-     "search_terms": "maillot sport oversize femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jogging large à bandes",
-     "colors": [
-      "noir",
-      "bordeaux"
-     ],
-     "search_terms": "jogging bandes femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean baggy à broderies",
-     "colors": [
-      "bleu brut"
-     ],
-     "search_terms": "jean baggy brodé femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Doudoune oversize brillante",
-     "colors": [
-      "noir",
-      "rouge"
-     ],
-     "search_terms": "doudoune oversize brillante femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste bomber satinée brodée",
-     "colors": [
-      "noir",
-      "vert"
-     ],
-     "search_terms": "bomber satiné brodé femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sneakers basketball montantes",
-     "colors": [
-      "blanc",
-      "rouge"
-     ],
-     "search_terms": "sneakers basketball montantes femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Bottes chunky à plateforme",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "bottes chunky plateforme femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac bandoulière logotypé",
-     "colors": [
-      "noir",
-      "doré"
-     ],
-     "search_terms": "sac bandoulière ville femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Grosses créoles dorées et chaîne à pendentif",
-     "colors": [
-      "doré"
-     ],
-     "search_terms": "créoles XXL chaîne pendentif femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Casquette ajustée et lunettes oversize",
-     "colors": [
-      "noir",
-      "doré"
-     ],
-     "search_terms": "casquette ajustée femme"
-    }
-   ],
-   "trend_score": 56,
+   "trend_score": 76,
    "age_ranges": [
     "18-25",
     "26-35"
@@ -3850,299 +2618,23 @@
      "search_terms": "lunettes rectangulaires femme"
     }
    ],
-   "trend_score": 50,
+   "trend_score": 58,
    "age_ranges": [
-    "18-25",
-    "26-35"
-   ]
-  },
-  {
-   "slug": "normcore-femme",
-   "name": "Normcore",
-   "gender": "femme",
-   "description": "L'anti-mode revendiquée : jean droit sans histoire, t-shirt uni, baskets confortables et polaire grise. Une neutralité si totale qu'elle en devient un statement — le confort d'abord, l'anonymat comme luxe.",
-   "vibe_keywords": [
-    "neutre",
-    "anonyme",
-    "confort",
-    "basique",
-    "anti-mode"
-   ],
-   "palette": [
-    "#B8B8B8",
-    "#5D5D5D",
-    "#E5E5E0",
-    "#39445B",
-    "#948E85"
-   ],
-   "icon_emoji": "🧦",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "T-shirt uni col rond coupe régulière",
-     "colors": [
-      "blanc",
-      "gris chiné"
-     ],
-     "search_terms": "t-shirt uni col rond femme"
-    },
-    {
-     "category": "haut",
-     "item": "Sweat gris sans logo",
-     "colors": [
-      "gris chiné"
-     ],
-     "search_terms": "sweat uni gris femme"
-    },
-    {
-     "category": "haut",
-     "item": "Chemise unie coupe droite",
-     "colors": [
-      "bleu ciel",
-      "blanc"
-     ],
-     "search_terms": "chemise unie droite femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean droit stone wash sans détail",
-     "colors": [
-      "bleu moyen"
-     ],
-     "search_terms": "jean droit stonewash femme"
-    },
-    {
-     "category": "bas",
-     "item": "Chino coupe régulière",
-     "colors": [
-      "beige",
-      "marine"
-     ],
-     "search_terms": "chino regular femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Polaire zippée grise",
-     "colors": [
-      "gris"
-     ],
-     "search_terms": "polaire zippée unie femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Coupe-vent simple à capuche",
-     "colors": [
-      "marine",
-      "vert"
-     ],
-     "search_terms": "coupe-vent capuche femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Baskets de running banales et confortables",
-     "colors": [
-      "blanc",
-      "gris"
-     ],
-     "search_terms": "baskets running confort femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Mocassins souples sans boucle",
-     "colors": [
-      "marron"
-     ],
-     "search_terms": "mocassins souples femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac à dos fonctionnel uni",
-     "colors": [
-      "gris",
-      "noir"
-     ],
-     "search_terms": "sac à dos uni femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Montre simple à bracelet nylon",
-     "colors": [
-      "noir",
-      "kaki"
-     ],
-     "search_terms": "montre bracelet nylon femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Casquette unie sans logo et chaussettes blanches",
-     "colors": [
-      "marine",
-      "blanc"
-     ],
-     "search_terms": "casquette unie femme"
-    }
-   ],
-   "trend_score": 42,
-   "age_ranges": [
-    "26-35",
-    "36+"
-   ]
-  },
-  {
-   "slug": "artsy-femme",
-   "name": "Artsy",
-   "gender": "femme",
-   "description": "La garde-robe comme galerie : imprimés picturaux, associations de couleurs inattendues, volumes sculpturaux et bijoux d'artisan. Chaque tenue est une composition, chaque accessoire une pièce unique chinée.",
-   "vibe_keywords": [
-    "créatif",
-    "coloré",
-    "sculptural",
-    "artisanal",
-    "expressif"
-   ],
-   "palette": [
-    "#E63946",
-    "#F4A261",
-    "#2A9D8F",
-    "#264653",
-    "#F1FAEE"
-   ],
-   "icon_emoji": "🎨",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Chemise à imprimé pictural abstrait",
-     "colors": [
-      "multicolore"
-     ],
-     "search_terms": "chemise imprimé abstrait femme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull en maille colorblock",
-     "colors": [
-      "orange",
-      "vert",
-      "bleu"
-     ],
-     "search_terms": "pull colorblock femme"
-    },
-    {
-     "category": "haut",
-     "item": "T-shirt d'exposition sérigraphié",
-     "colors": [
-      "blanc",
-      "écru"
-     ],
-     "search_terms": "t-shirt sérigraphié art femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon large à motif géométrique",
-     "colors": [
-      "multicolore",
-      "noir blanc"
-     ],
-     "search_terms": "pantalon large motif géométrique femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jupe midi asymétrique colorée",
-     "colors": [
-      "fuchsia",
-      "orange"
-     ],
-     "search_terms": "jupe midi asymétrique femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe ample à imprimé graphique",
-     "colors": [
-      "multicolore"
-     ],
-     "search_terms": "robe ample imprimé graphique femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Manteau oversize à motif ou couleur franche",
-     "colors": [
-      "rouge",
-      "carreaux colorés"
-     ],
-     "search_terms": "manteau coloré oversize femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Kimono long en coton imprimé",
-     "colors": [
-      "indigo",
-      "multicolore"
-     ],
-     "search_terms": "kimono long imprimé femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Derbies à plateforme bicolores",
-     "colors": [
-      "noir blanc",
-      "rouge"
-     ],
-     "search_terms": "derbies plateforme bicolores femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Baskets colorées dépareillées de la tenue",
-     "colors": [
-      "jaune",
-      "vert"
-     ],
-     "search_terms": "baskets colorées femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac cabas en textile tissé artisanal",
-     "colors": [
-      "multicolore"
-     ],
-     "search_terms": "sac tissé artisanal femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Boucles sculpturales en céramique ou résine",
-     "colors": [
-      "terracotta",
-      "bleu"
-     ],
-     "search_terms": "boucles céramique sculpturales femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Lunettes à monture épaisse colorée",
-     "colors": [
-      "rouge",
-      "écaille"
-     ],
-     "search_terms": "lunettes monture colorée femme"
-    }
-   ],
-   "trend_score": 72,
-   "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
+    "18-25"
    ]
   },
   {
    "slug": "western-femme",
-   "name": "Western",
+   "name": "Coastal Cowgirl",
    "gender": "femme",
    "description": "L'Ouest américain au féminin : santiags brodées, jean brut, chemise à pressions nacrées et daim à franges. Entre rodéo et road trip, des matières patinées et des ceintures à grosse boucle qui signent la silhouette.",
    "vibe_keywords": [
-    "cowboy",
+    "bottes cowboy",
+    "denim délavé",
     "daim",
     "franges",
-    "denim",
-    "road trip"
+    "plage",
+    "western"
    ],
    "palette": [
     "#8B5E3C",
@@ -4268,147 +2760,7 @@
      "search_terms": "ceinture boucle western femme"
     }
    ],
-   "trend_score": 78,
-   "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
-   ]
-  },
-  {
-   "slug": "avant-garde-femme",
-   "name": "Avant-Garde",
-   "gender": "femme",
-   "description": "La mode comme expérimentation : volumes déconstruits, asymétries radicales, noir conceptuel et drapés architecturaux. On sculpte la silhouette plus qu'on ne s'habille, entre podium japonais et galerie d'art.",
-   "vibe_keywords": [
-    "conceptuel",
-    "déconstruit",
-    "architectural",
-    "radical",
-    "sculpture"
-   ],
-   "palette": [
-    "#000000",
-    "#1E1E1E",
-    "#4B4B4B",
-    "#8F8F8F",
-    "#F5F5F5"
-   ],
-   "icon_emoji": "🖤",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Top asymétrique drapé",
-     "colors": [
-      "noir",
-      "blanc cassé"
-     ],
-     "search_terms": "top asymétrique drapé femme"
-    },
-    {
-     "category": "haut",
-     "item": "Chemise déconstruite à coutures apparentes",
-     "colors": [
-      "blanc",
-      "noir"
-     ],
-     "search_terms": "chemise déconstruite femme"
-    },
-    {
-     "category": "haut",
-     "item": "Maille longue déformée à trous volontaires",
-     "colors": [
-      "noir",
-      "gris"
-     ],
-     "search_terms": "pull long destructuré femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon sarouel drapé",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "pantalon sarouel drapé femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jupe longue asymétrique à empiècements",
-     "colors": [
-      "noir",
-      "anthracite"
-     ],
-     "search_terms": "jupe longue asymétrique femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe sculpturale à volume déporté",
-     "colors": [
-      "noir",
-      "blanc"
-     ],
-     "search_terms": "robe volume sculptural femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Manteau cocon oversize sans boutons",
-     "colors": [
-      "noir",
-      "gris foncé"
-     ],
-     "search_terms": "manteau cocon oversize femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste tailoring déstructurée asymétrique",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "veste déstructurée femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Derbies à semelle XXL sculpturale",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "derbies semelle épaisse femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Bottes à bout carré architectural",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "bottes bout carré femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac géométrique rigide non conventionnel",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "sac géométrique rigide femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Manchette sculpturale argent brossé",
-     "colors": [
-      "argent brossé"
-     ],
-     "search_terms": "manchette sculpturale femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Écharpe XXL drapée en jersey",
-     "colors": [
-      "noir",
-      "gris"
-     ],
-     "search_terms": "écharpe XXL jersey femme"
-    }
-   ],
-   "trend_score": 50,
+   "trend_score": 68,
    "age_ranges": [
     "18-25",
     "26-35"
@@ -4420,11 +2772,11 @@
    "gender": "homme",
    "description": "Le vestiaire des clubs privés et des maisons de famille : blazers croisés, cachemire, chinos impeccables et cuir patiné. Aucune ostentation, seulement des matières qui durent et des coupes qui traversent les décennies.",
    "vibe_keywords": [
+    "quiet luxury",
     "héritage",
-    "élégance",
-    "discrétion",
     "cachemire",
-    "intemporel"
+    "intemporel",
+    "discrétion"
    ],
    "palette": [
     "#1B2A41",
@@ -4541,11 +2893,10 @@
      "search_terms": "ceinture cuir tressée homme"
     }
    ],
-   "trend_score": 68,
+   "trend_score": 78,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
@@ -4676,24 +3027,22 @@
      "search_terms": "écharpe laine homme"
     }
    ],
-   "trend_score": 70,
+   "trend_score": 58,
    "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
    "slug": "casual-chic-homme",
-   "name": "Casual Chic",
+   "name": "Clean Fit",
    "gender": "homme",
    "description": "Le smart casual maîtrisé : blazer sur t-shirt blanc, chino ajusté, sneakers propres. Assez habillé pour un rendez-vous client, assez détendu pour un déjeuner en terrasse.",
    "vibe_keywords": [
-    "polyvalent",
+    "clean fit",
     "soigné",
-    "moderne",
-    "équilibre",
-    "smart casual"
+    "basiques premium",
+    "minimal",
+    "effortless"
    ],
    "palette": [
     "#3D405B",
@@ -4809,136 +3158,10 @@
      "search_terms": "ceinture cuir réversible homme"
     }
    ],
-   "trend_score": 76,
+   "trend_score": 80,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
-   ]
-  },
-  {
-   "slug": "businesswear-homme",
-   "name": "Businesswear",
-   "gender": "homme",
-   "description": "Le costume comme outil de travail : coupes ajustées, tissus infroissables, chemises nettes et souliers cirés. Une garde-robe d'exécutif pensée pour la crédibilité, du pitch matinal au dîner d'affaires.",
-   "vibe_keywords": [
-    "costume",
-    "professionnel",
-    "autorité",
-    "netteté",
-    "corporate"
-   ],
-   "palette": [
-    "#1C1C1E",
-    "#39445B",
-    "#FFFFFF",
-    "#6E7783",
-    "#5C0A14"
-   ],
-   "icon_emoji": "🤝",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Chemise blanche en twill à col semi-italien",
-     "colors": [
-      "blanc",
-      "bleu ciel"
-     ],
-     "search_terms": "chemise twill col italien homme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull fin col V sous veste",
-     "colors": [
-      "marine",
-      "gris anthracite"
-     ],
-     "search_terms": "pull fin col V homme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon de costume en laine ajusté",
-     "colors": [
-      "gris anthracite",
-      "marine"
-     ],
-     "search_terms": "pantalon costume laine homme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon de flanelle dépareillé",
-     "colors": [
-      "gris clair"
-     ],
-     "search_terms": "pantalon flanelle homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste de costume deux boutons assortie",
-     "colors": [
-      "marine",
-      "gris"
-     ],
-     "search_terms": "costume deux boutons homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Manteau croisé en laine peignée",
-     "colors": [
-      "anthracite",
-      "camel"
-     ],
-     "search_terms": "manteau croisé laine homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Richelieus en cuir glacé",
-     "colors": [
-      "noir",
-      "marron foncé"
-     ],
-     "search_terms": "richelieu cuir homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Double boucle en cuir lisse",
-     "colors": [
-      "marron"
-     ],
-     "search_terms": "chaussures double boucle homme"
-    },
-    {
-     "category": "sac",
-     "item": "Porte-documents rigide en cuir",
-     "colors": [
-      "noir",
-      "cognac"
-     ],
-     "search_terms": "porte-documents cuir homme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Montre habillée fine et boutons de manchette",
-     "colors": [
-      "argenté",
-      "doré"
-     ],
-     "search_terms": "boutons manchette homme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Cravate en soie unie et ceinture assortie aux souliers",
-     "colors": [
-      "bordeaux",
-      "marine"
-     ],
-     "search_terms": "cravate soie unie homme"
-    }
-   ],
-   "trend_score": 55,
-   "age_ranges": [
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
@@ -4948,9 +3171,9 @@
    "description": "Le style Ivy League : blazer à écusson, pull jeté sur les épaules, chino à revers et chaussures bateau. Un classicisme collégien, coloré et optimiste, entre bibliothèque et voilier.",
    "vibe_keywords": [
     "ivy league",
-    "collégien",
-    "rayures",
-    "nautique",
+    "ralph lauren aesthetic",
+    "rugby",
+    "campus",
     "classique"
    ],
    "palette": [
@@ -5071,7 +3294,7 @@
    "trend_score": 64,
    "age_ranges": [
     "18-25",
-    "26-35"
+    "25-30"
    ]
   },
   {
@@ -5201,10 +3424,9 @@
      "search_terms": "écharpe laine carreaux homme"
     }
    ],
-   "trend_score": 58,
+   "trend_score": 60,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ]
   },
   {
@@ -5335,21 +3557,20 @@
    ],
    "trend_score": 58,
    "age_ranges": [
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
    "slug": "scandinave-homme",
-   "name": "Scandinave",
+   "name": "Stockholm Style",
    "gender": "homme",
    "description": "Le style Copenhague au masculin : superpositions de mailles et de vestes fonctionnelles, tons sourds, coupes amples mais nettes. Du pratique beau, pensé pour le vélo comme pour le studio de design.",
    "vibe_keywords": [
-    "nordique",
-    "fonctionnel",
+    "stockholm style",
+    "neutres",
     "superposition",
-    "sobre",
-    "design"
+    "ample",
+    "maille fine"
    ],
    "palette": [
     "#E9E5E0",
@@ -5467,147 +3688,10 @@
      "search_terms": "bonnet mérinos revers homme"
     }
    ],
-   "trend_score": 64,
+   "trend_score": 74,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
-   ]
-  },
-  {
-   "slug": "coastal-homme",
-   "name": "Coastal",
-   "gender": "homme",
-   "description": "L'allure bord de mer décontractée : lin froissé, polos délavés, shorts en toile et espadrilles. Des blancs, des sables et des bleus qui sentent les vacances, portés avec un négligé maîtrisé.",
-   "vibe_keywords": [
-    "lin",
-    "estival",
-    "détente",
-    "marin",
-    "solaire"
-   ],
-   "palette": [
-    "#FDFBF7",
-    "#A8C4D4",
-    "#2E4E6B",
-    "#E5D9C3",
-    "#C19A6B"
-   ],
-   "icon_emoji": "🌊",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Chemise en lin blanche manches retroussées",
-     "colors": [
-      "blanc",
-      "sable"
-     ],
-     "search_terms": "chemise lin homme"
-    },
-    {
-     "category": "haut",
-     "item": "Polo en jersey délavé",
-     "colors": [
-      "bleu délavé",
-      "écru"
-     ],
-     "search_terms": "polo jersey délavé homme"
-    },
-    {
-     "category": "haut",
-     "item": "T-shirt rayé esprit marinière",
-     "colors": [
-      "écru",
-      "bleu"
-     ],
-     "search_terms": "t-shirt rayé marin homme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon en lin à cordon",
-     "colors": [
-      "sable",
-      "blanc"
-     ],
-     "search_terms": "pantalon lin cordon homme"
-    },
-    {
-     "category": "bas",
-     "item": "Short en toile délavée",
-     "colors": [
-      "bleu",
-      "beige"
-     ],
-     "search_terms": "short toile homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Surchemise en lin épais",
-     "colors": [
-      "sable",
-      "bleu gris"
-     ],
-     "search_terms": "surchemise lin homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Blouson léger en coton délavé",
-     "colors": [
-      "écru",
-      "bleu ciel"
-     ],
-     "search_terms": "blouson coton léger homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Espadrilles en toile",
-     "colors": [
-      "écru",
-      "marine"
-     ],
-     "search_terms": "espadrilles toile homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sandales en cuir à double bride",
-     "colors": [
-      "marron",
-      "naturel"
-     ],
-     "search_terms": "sandales cuir homme"
-    },
-    {
-     "category": "sac",
-     "item": "Tote de plage en toile épaisse",
-     "colors": [
-      "écru",
-      "rayures"
-     ],
-     "search_terms": "tote plage toile homme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Bracelet de perles de coquillage ou corde",
-     "colors": [
-      "blanc",
-      "naturel"
-     ],
-     "search_terms": "bracelet coquillage corde homme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Chapeau de paille et lunettes écaille claire",
-     "colors": [
-      "naturel",
-      "écaille"
-     ],
-     "search_terms": "chapeau paille homme"
-    }
-   ],
-   "trend_score": 64,
-   "age_ranges": [
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
@@ -5738,11 +3822,9 @@
      "search_terms": "chapeau panama homme"
     }
    ],
-   "trend_score": 76,
+   "trend_score": 74,
    "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
@@ -5872,10 +3954,9 @@
      "search_terms": "foulard cou homme"
     }
    ],
-   "trend_score": 66,
+   "trend_score": 62,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "25-30"
    ]
   },
   {
@@ -6006,154 +4087,23 @@
      "search_terms": "lunettes fumées rétro homme"
     }
    ],
-   "trend_score": 72,
+   "trend_score": 68,
    "age_ranges": [
     "18-25",
-    "26-35"
-   ]
-  },
-  {
-   "slug": "mod-homme",
-   "name": "Mod",
-   "gender": "homme",
-   "description": "Le dandy sixties de Carnaby Street : costumes slim trois boutons, polos ajustés, parka militaire sur le tout et desert boots. Une précision millimétrée, entre scooter et club de soul music.",
-   "vibe_keywords": [
-    "sixties",
-    "tailored",
-    "scooter",
-    "soul",
-    "dandy"
-   ],
-   "palette": [
-    "#1F2937",
-    "#B91C1C",
-    "#F3F4F6",
-    "#065F46",
-    "#111827"
-   ],
-   "icon_emoji": "🛵",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Polo ajusté à liseré contrastant",
-     "colors": [
-      "noir",
-      "bordeaux"
-     ],
-     "search_terms": "polo ajusté liseré homme"
-    },
-    {
-     "category": "haut",
-     "item": "Chemise cintrée à col rond ou pointu court",
-     "colors": [
-      "blanc",
-      "bleu marine"
-     ],
-     "search_terms": "chemise cintrée col court homme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull cycliste zippé en maille fine",
-     "colors": [
-      "bordeaux",
-      "marine"
-     ],
-     "search_terms": "pull zippé maille fine homme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon de costume slim à ourlet court",
-     "colors": [
-      "gris",
-      "prince-de-galles"
-     ],
-     "search_terms": "pantalon slim ourlet court homme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean slim brut à revers fin",
-     "colors": [
-      "brut"
-     ],
-     "search_terms": "jean slim revers homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Costume trois boutons slim",
-     "colors": [
-      "gris anthracite",
-      "bleu nuit"
-     ],
-     "search_terms": "costume trois boutons slim homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Parka militaire à capuche portée sur costume",
-     "colors": [
-      "kaki"
-     ],
-     "search_terms": "parka militaire homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Desert boots en daim",
-     "colors": [
-      "sable",
-      "brun"
-     ],
-     "search_terms": "desert boots daim homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Derbies vernies bout effilé",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "derbies vernies homme"
-    },
-    {
-     "category": "sac",
-     "item": "Sacoche compacte en cuir noir",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "sacoche compacte cuir homme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Épingle de col et montre fine",
-     "colors": [
-      "argenté"
-     ],
-     "search_terms": "montre fine vintage homme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Cravate fine tricot et lunettes à monture épaisse",
-     "colors": [
-      "noir",
-      "bordeaux"
-     ],
-     "search_terms": "cravate tricot fine homme"
-    }
-   ],
-   "trend_score": 44,
-   "age_ranges": [
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
    "slug": "safari-homme",
-   "name": "Safari",
+   "name": "Khaki Coded",
    "gender": "homme",
    "description": "L'explorateur élégant : saharienne à quatre poches, tons sable et kaki, coton robuste et cuir fauve. Un vestiaire utilitaire chic qui évoque les grands espaces sans quitter la ville.",
    "vibe_keywords": [
-    "explorateur",
     "kaki",
     "utilitaire",
     "aventure",
-    "naturel"
+    "poches",
+    "terreux"
    ],
    "palette": [
     "#C2B280",
@@ -6272,11 +4222,10 @@
      "search_terms": "chapeau brousse homme"
     }
    ],
-   "trend_score": 80,
+   "trend_score": 82,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
@@ -6285,11 +4234,11 @@
    "gender": "homme",
    "description": "Le ranch dans la peau : chemise à empiècements et pressions nacrées, jean brut à santiags, veste en daim à franges. Du denim patiné, du cuir gravé et une boucle de ceinture qui ne passe pas inaperçue.",
    "vibe_keywords": [
-    "cowboy",
+    "cowboycore",
     "denim",
-    "cuir",
+    "daim",
     "franges",
-    "ranch"
+    "héritage"
    ],
    "palette": [
     "#8B5E3C",
@@ -6403,11 +4352,10 @@
      "search_terms": "ceinture boucle western homme"
     }
    ],
-   "trend_score": 70,
+   "trend_score": 72,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
@@ -6416,11 +4364,11 @@
    "gender": "homme",
    "description": "L'héritage des vêtements de travail américains : toile canvas, denim brut, surchemises épaisses et boots increvables. Des pièces pensées pour durer, patinées par l'usage, portées amples et superposées.",
    "vibe_keywords": [
+    "carhartt style",
+    "chore jacket",
     "canvas",
-    "durable",
-    "patine",
-    "atelier",
-    "authentique"
+    "double genou",
+    "patine"
    ],
    "palette": [
     "#6E4A2E",
@@ -6539,11 +4487,10 @@
      "search_terms": "casquette toile homme"
     }
    ],
-   "trend_score": 74,
+   "trend_score": 78,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
@@ -6674,10 +4621,9 @@
      "search_terms": "casquette brodée homme"
     }
    ],
-   "trend_score": 66,
+   "trend_score": 70,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ]
   },
   {
@@ -6810,10 +4756,10 @@
      "search_terms": "bob technique homme"
     }
    ],
-   "trend_score": 64,
+   "trend_score": 72,
    "age_ranges": [
     "18-25",
-    "26-35"
+    "25-30"
    ]
   },
   {
@@ -6944,7 +4890,7 @@
      "search_terms": "lunettes fines miroir homme"
     }
    ],
-   "trend_score": 68,
+   "trend_score": 70,
    "age_ranges": [
     "18-25"
    ]
@@ -7078,10 +5024,9 @@
      "search_terms": "bonnet slouchy homme"
     }
    ],
-   "trend_score": 60,
+   "trend_score": 56,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ]
   },
   {
@@ -7211,11 +5156,10 @@
      "search_terms": "casquette performance homme"
     }
    ],
-   "trend_score": 70,
+   "trend_score": 60,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ]
   },
   {
@@ -7340,23 +5284,22 @@
      "search_terms": "tour de cou technique homme"
     }
    ],
-   "trend_score": 42,
+   "trend_score": 45,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ]
   },
   {
    "slug": "rock-homme",
-   "name": "Rock",
+   "name": "Rockstar",
    "gender": "homme",
    "description": "Le rocker éternel : perfecto usé, jean slim noir, t-shirt de tournée et boots à talon cubain. Du cuir, des bagues en argent et une dégaine qui sent la scène et le bitume.",
    "vibe_keywords": [
+    "rockstar",
     "cuir",
-    "scène",
-    "noir",
-    "attitude",
-    "vintage"
+    "skinny",
+    "band tee vintage",
+    "scène"
    ],
    "palette": [
     "#000000",
@@ -7467,143 +5410,10 @@
      "search_terms": "bandana homme"
     }
    ],
-   "trend_score": 62,
+   "trend_score": 66,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
-   ]
-  },
-  {
-   "slug": "punk-homme",
-   "name": "Punk",
-   "gender": "homme",
-   "description": "L'énergie brute du DIY : perfecto clouté, jean déchiré à épingles, tartan et rangers coquées. Patchs cousus main, slogans et sécurité épinglée — un refus du propre-sur-soi érigé en esthétique.",
-   "vibe_keywords": [
-    "DIY",
-    "clouté",
-    "tartan",
-    "rebelle",
-    "brut"
-   ],
-   "palette": [
-    "#000000",
-    "#C41E3A",
-    "#4A4A4A",
-    "#F2F2F2",
-    "#5C5346"
-   ],
-   "icon_emoji": "🧷",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "T-shirt à slogan sérigraphié déchiré",
-     "colors": [
-      "noir",
-      "blanc"
-     ],
-     "search_terms": "t-shirt slogan punk homme"
-    },
-    {
-     "category": "haut",
-     "item": "Chemise à carreaux tartan portée ouverte",
-     "colors": [
-      "tartan rouge"
-     ],
-     "search_terms": "chemise tartan homme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull en maille déchirée volontairement",
-     "colors": [
-      "noir",
-      "gris"
-     ],
-     "search_terms": "pull maille déchirée homme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean skinny déchiré à épingles",
-     "colors": [
-      "noir",
-      "délavé"
-     ],
-     "search_terms": "jean skinny déchiré homme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon tartan à sangles bondage",
-     "colors": [
-      "tartan rouge noir"
-     ],
-     "search_terms": "pantalon tartan sangles homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Perfecto clouté à patchs peints",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "perfecto clouté homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste en jean sans manches à patchs",
-     "colors": [
-      "noir",
-      "délavé"
-     ],
-     "search_terms": "veste jean sans manches patchs homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Rangers coquées à lacets rouges",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "rangers coquées homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Baskets en toile customisées au marqueur",
-     "colors": [
-      "noir",
-      "blanc"
-     ],
-     "search_terms": "baskets toile custom homme"
-    },
-    {
-     "category": "sac",
-     "item": "Besace militaire peinte à la main",
-     "colors": [
-      "olive",
-      "noir"
-     ],
-     "search_terms": "besace militaire homme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Collier de chien clouté et épingles à nourrice",
-     "colors": [
-      "argenté",
-      "noir"
-     ],
-     "search_terms": "collier clouté homme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Ceinture à clous pyramide et badges épinglés",
-     "colors": [
-      "noir",
-      "argenté"
-     ],
-     "search_terms": "ceinture clous pyramide homme"
-    }
-   ],
-   "trend_score": 58,
-   "age_ranges": [
-    "18-25",
-    "26-35"
+    "25-30"
    ]
   },
   {
@@ -7732,23 +5542,23 @@
      "search_terms": "casquette snapback homme"
     }
    ],
-   "trend_score": 70,
+   "trend_score": 64,
    "age_ranges": [
     "18-25",
-    "26-35"
+    "25-30"
    ]
   },
   {
    "slug": "avant-garde-homme",
-   "name": "Avant-Garde",
+   "name": "Archive Fashion",
    "gender": "homme",
    "description": "La silhouette comme manifeste : noir intégral, volumes déconstruits, jupes-pantalons et superpositions asymétriques. Une mode conceptuelle qui interroge le vêtement masculin plus qu'elle ne l'habille.",
    "vibe_keywords": [
-    "conceptuel",
+    "archive",
     "déconstruit",
-    "noir",
-    "radical",
-    "sculptural"
+    "pièces rares",
+    "designer vintage",
+    "silhouette"
    ],
    "palette": [
     "#000000",
@@ -7861,152 +5671,23 @@
      "search_terms": "écharpe tube jersey homme"
     }
    ],
-   "trend_score": 48,
+   "trend_score": 62,
    "age_ranges": [
     "18-25",
-    "26-35"
-   ]
-  },
-  {
-   "slug": "e-boy-homme",
-   "name": "E-Boy",
-   "gender": "homme",
-   "description": "L'esthétique alt des réseaux : layering t-shirt sur manches longues rayées, pantalon large à chaîne, vernis noir et raie au milieu. Un mix skate, grunge et anime calibré pour la caméra frontale.",
-   "vibe_keywords": [
-    "alt",
-    "internet",
-    "layering",
-    "chaînes",
-    "anime"
-   ],
-   "palette": [
-    "#0D0D0D",
-    "#6C2EB9",
-    "#B3175E",
-    "#F2F2F2",
-    "#3A3A3A"
-   ],
-   "icon_emoji": "⛓️",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "T-shirt oversize sur manches longues rayées",
-     "colors": [
-      "noir",
-      "rayures noir blanc"
-     ],
-     "search_terms": "t-shirt superposé rayures homme"
-    },
-    {
-     "category": "haut",
-     "item": "Polo zippé noir à bord contrastant",
-     "colors": [
-      "noir",
-      "blanc"
-     ],
-     "search_terms": "polo zippé noir homme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull rayé oversize en maille",
-     "colors": [
-      "noir violet",
-      "noir rouge"
-     ],
-     "search_terms": "pull rayé oversize homme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon large noir à chaîne",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "pantalon large chaîne homme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean baggy noir délavé",
-     "colors": [
-      "noir délavé"
-     ],
-     "search_terms": "jean baggy noir homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste en jean oversize à patchs",
-     "colors": [
-      "noir",
-      "délavé"
-     ],
-     "search_terms": "veste jean oversize homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Hoodie zippé oversize porté ouvert",
-     "colors": [
-      "noir",
-      "gris"
-     ],
-     "search_terms": "hoodie zippé oversize homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Baskets montantes en toile noire",
-     "colors": [
-      "noir",
-      "blanc"
-     ],
-     "search_terms": "baskets montantes toile homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Boots plateforme à lacets",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "boots plateforme homme"
-    },
-    {
-     "category": "sac",
-     "item": "Tote bag noir sérigraphié",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "tote bag noir homme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Chaîne à cadenas et bagues argentées",
-     "colors": [
-      "argenté"
-     ],
-     "search_terms": "collier chaîne cadenas homme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Bonnet fin, ceinture cloutée et vernis noir",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "bonnet fin noir homme"
-    }
-   ],
-   "trend_score": 30,
-   "age_ranges": [
-    "18-25"
+    "25-30"
    ]
   },
   {
    "slug": "skate-homme",
-   "name": "Skate",
+   "name": "Skater",
    "gender": "homme",
    "description": "Le vestiaire du skatepark : pantalon large qui casse sur la chaussure, t-shirt graphique, sweat à capuche et paire vulcanisée abîmée par le grip. Une authenticité qui ne se force pas.",
    "vibe_keywords": [
-    "skatepark",
+    "skater",
     "baggy",
+    "graphique",
     "vulcanisé",
-    "authentique",
-    "graphique"
+    "DIY"
    ],
    "palette": [
     "#6B7A5E",
@@ -8125,22 +5806,22 @@
      "search_terms": "bonnet court homme"
     }
    ],
-   "trend_score": 60,
+   "trend_score": 66,
    "age_ranges": [
     "18-25"
    ]
   },
   {
    "slug": "hip-hop-homme",
-   "name": "Hip-Hop",
+   "name": "90s Hip-Hop",
    "gender": "homme",
    "description": "Du bloc au stade : survêtements coordonnés, doudounes XXL, chaînes en or et sneakers de collection au pied. L'héritage du rap dans les proportions, les logos et l'assurance de la démarche.",
    "vibe_keywords": [
-    "rap",
-    "or",
-    "XXL",
-    "sneakers",
-    "statement"
+    "90s hip hop",
+    "baggy",
+    "varsity",
+    "boots jaunes",
+    "or"
    ],
    "palette": [
     "#111111",
@@ -8257,157 +5938,22 @@
      "search_terms": "casquette ajustée homme"
     }
    ],
-   "trend_score": 60,
+   "trend_score": 58,
    "age_ranges": [
-    "18-25",
-    "26-35"
-   ]
-  },
-  {
-   "slug": "normcore-homme",
-   "name": "Normcore",
-   "gender": "homme",
-   "description": "L'uniforme de celui qui ne veut pas en avoir : jean droit standard, t-shirt gris, polaire zippée et baskets de papa. Une banalité si assumée qu'elle devient une position esthétique.",
-   "vibe_keywords": [
-    "banal",
-    "neutre",
-    "confort",
-    "anonyme",
-    "basique"
-   ],
-   "palette": [
-    "#B8B8B8",
-    "#5D5D5D",
-    "#E5E5E0",
-    "#39445B",
-    "#948E85"
-   ],
-   "icon_emoji": "🧢",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "T-shirt gris col rond coupe standard",
-     "colors": [
-      "gris chiné",
-      "blanc"
-     ],
-     "search_terms": "t-shirt gris standard homme"
-    },
-    {
-     "category": "haut",
-     "item": "Polo uni sans logo",
-     "colors": [
-      "marine",
-      "gris"
-     ],
-     "search_terms": "polo uni homme"
-    },
-    {
-     "category": "haut",
-     "item": "Sweat col rond basique",
-     "colors": [
-      "gris",
-      "marine"
-     ],
-     "search_terms": "sweat basique homme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean droit stone wash sans marque visible",
-     "colors": [
-      "bleu moyen"
-     ],
-     "search_terms": "jean droit stonewash homme"
-    },
-    {
-     "category": "bas",
-     "item": "Chino coupe regular",
-     "colors": [
-      "beige",
-      "gris"
-     ],
-     "search_terms": "chino regular homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Polaire zippée unie",
-     "colors": [
-      "gris",
-      "marine"
-     ],
-     "search_terms": "polaire zippée homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Coupe-vent simple sans marquage",
-     "colors": [
-      "marine",
-      "vert"
-     ],
-     "search_terms": "coupe-vent uni homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Baskets de running blanches banales",
-     "colors": [
-      "blanc",
-      "gris"
-     ],
-     "search_terms": "baskets running blanches homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Chaussures de marche confortables",
-     "colors": [
-      "gris",
-      "marron"
-     ],
-     "search_terms": "chaussures marche confort homme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac à dos fonctionnel uni",
-     "colors": [
-      "noir",
-      "gris"
-     ],
-     "search_terms": "sac à dos uni homme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Montre simple à bracelet résine ou nylon",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "montre simple homme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Casquette unie et chaussettes blanches",
-     "colors": [
-      "marine",
-      "blanc"
-     ],
-     "search_terms": "casquette unie homme"
-    }
-   ],
-   "trend_score": 45,
-   "age_ranges": [
-    "26-35",
-    "36+"
+    "18-25"
    ]
   },
   {
    "slug": "artsy-homme",
-   "name": "Artsy",
+   "name": "Downtown Boy",
    "gender": "homme",
    "description": "L'artiste en résidence : chemises à imprimés picturaux, pantalons amples colorés, vestes dépareillées et lunettes d'architecte. Un goût du mélange et de la pièce chinée qui transforme la tenue en collage.",
    "vibe_keywords": [
+    "downtown",
+    "indie",
+    "friperie",
     "créatif",
-    "coloré",
-    "collage",
-    "chiné",
-    "expressif"
+    "urbain"
    ],
    "palette": [
     "#E63946",
@@ -8524,155 +6070,18 @@
      "search_terms": "lunettes monture épaisse homme"
     }
    ],
-   "trend_score": 66,
+   "trend_score": 72,
    "age_ranges": [
-    "18-25",
-    "26-35"
-   ]
-  },
-  {
-   "slug": "utility-homme",
-   "name": "Utility",
-   "gender": "homme",
-   "description": "L'esprit militaire et fonctionnel civilisé : field jackets, cargos ripstop, kakis et surplus revisités. Des poches utiles, des tissus qui encaissent et une palette terreuse qui va avec tout.",
-   "vibe_keywords": [
-    "militaire",
-    "fonctionnel",
-    "ripstop",
-    "surplus",
-    "terreux"
-   ],
-   "palette": [
-    "#4A4634",
-    "#6B705C",
-    "#8B7D5B",
-    "#2F2A25",
-    "#C2B280"
-   ],
-   "icon_emoji": "🎒",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Chemise militaire à poches à rabat",
-     "colors": [
-      "olive",
-      "kaki"
-     ],
-     "search_terms": "chemise militaire poches homme"
-    },
-    {
-     "category": "haut",
-     "item": "T-shirt épais col rond",
-     "colors": [
-      "olive",
-      "sable"
-     ],
-     "search_terms": "t-shirt épais uni homme"
-    },
-    {
-     "category": "haut",
-     "item": "Pull commando à renforts épaules",
-     "colors": [
-      "olive",
-      "marine"
-     ],
-     "search_terms": "pull commando homme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon cargo ripstop",
-     "colors": [
-      "olive",
-      "camo"
-     ],
-     "search_terms": "pantalon cargo ripstop homme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon fatigue à poches plaquées",
-     "colors": [
-      "olive",
-      "sable"
-     ],
-     "search_terms": "pantalon fatigue homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Field jacket M65 revisitée",
-     "colors": [
-      "olive"
-     ],
-     "search_terms": "field jacket homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Gilet utilitaire multipoches",
-     "colors": [
-      "kaki",
-      "noir"
-     ],
-     "search_terms": "gilet utilitaire homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Boots militaires en cuir et nylon",
-     "colors": [
-      "noir",
-      "coyote"
-     ],
-     "search_terms": "boots militaires homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sneakers en toile ripstop",
-     "colors": [
-      "olive",
-      "sable"
-     ],
-     "search_terms": "sneakers ripstop homme"
-    },
-    {
-     "category": "sac",
-     "item": "Musette militaire en toile épaisse",
-     "colors": [
-      "olive"
-     ],
-     "search_terms": "musette militaire homme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Plaque militaire et montre de terrain",
-     "colors": [
-      "acier",
-      "kaki"
-     ],
-     "search_terms": "collier plaque militaire homme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Ceinture sangle à boucle métal et bob camo",
-     "colors": [
-      "olive",
-      "camo"
-     ],
-     "search_terms": "ceinture sangle homme"
-    }
-   ],
-   "trend_score": 78,
-   "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
+    "18-25"
    ]
   },
   {
    "slug": "indie-sleaze-femme",
    "name": "Indie Sleaze",
    "gender": "femme",
-   "trend_score": 88,
+   "trend_score": 90,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ],
    "description": "Le retour du chaos cool des années 2008-2012 : jean skinny, t-shirt de groupe chiné, cuir clouté et eyeliner charbonneux. Un style volontairement débraillé, photographié au flash, qui envoie balader la perfection clean girl. On superpose du vintage authentique et on assume le froissé.",
    "vibe_keywords": [
@@ -8807,9 +6216,9 @@
   },
   {
    "slug": "poete-core-femme",
-   "name": "Poet-Core",
+   "name": "Poetcore",
    "gender": "femme",
-   "trend_score": 85,
+   "trend_score": 78,
    "age_ranges": [
     "18-25",
     "26-35"
@@ -8817,10 +6226,11 @@
    "description": "Le rebranding torturé de l'académique, annoncé par Pinterest (+175 % de recherches) : col roulé oversize, blazer vintage trop grand, sacoche de messager pleine de carnets. Une mélancolie littéraire portée avec nonchalance, entre bibliothèque et café de quartier.",
    "vibe_keywords": [
     "littéraire",
+    "col roulé",
+    "blazer vintage",
+    "sacoche usée",
     "mélancolique",
-    "chiné",
-    "intello",
-    "automnal"
+    "intello"
    ],
    "palette": [
     "#2f2a25",
@@ -8950,460 +6360,21 @@
    ]
   },
   {
-   "slug": "maximaliste-glam-femme",
-   "name": "Glamoratti Maximaliste",
-   "gender": "femme",
-   "trend_score": 86,
-   "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
-   ],
-   "description": "Le grand retour à l'opulence après des années de beige : épaules sculptées, manches volumineuses, léopard délicat et doré assumé. Pinterest l'appelle « Glamoratti » — plus c'est spectaculaire, mieux c'est. Un maximalisme joyeux qui célèbre la personnalité plutôt que la discrétion.",
-   "vibe_keywords": [
-    "opulent",
-    "spectaculaire",
-    "doré",
-    "volume",
-    "assumé",
-    "excentrique"
-   ],
-   "palette": [
-    "#7b1e3c",
-    "#d4af37",
-    "#12100e",
-    "#4b0082"
-   ],
-   "icon_emoji": "💎",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Blouse satinée à manches bouffantes spectaculaires",
-     "colors": [
-      "bordeaux",
-      "émeraude",
-      "violet"
-     ],
-     "search_terms": "blouse satin manches bouffantes volume femme"
-    },
-    {
-     "category": "haut",
-     "item": "Top structuré à épaules sculptées ou col cheminée",
-     "colors": [
-      "noir",
-      "doré"
-     ],
-     "search_terms": "top epaules structurees col cheminee femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon palazzo à imprimé fort ou couleur saturée",
-     "colors": [
-      "imprimé léopard",
-      "fuchsia",
-      "violet"
-     ],
-     "search_terms": "pantalon palazzo imprime large femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jupe volumineuse en taffetas ou peplum sculptural",
-     "colors": [
-      "noir",
-      "rouge profond"
-     ],
-     "search_terms": "jupe taffetas volume peplum femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe drapée éclatante à volume assumé",
-     "colors": [
-      "rouge",
-      "or",
-      "violet profond"
-     ],
-     "search_terms": "robe drapee soiree volume statement femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Blazer à épaulettes marquées, coupe puissante années 80",
-     "colors": [
-      "noir",
-      "bordeaux"
-     ],
-     "search_terms": "blazer epaulettes oversize puissant femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Manteau en fausse fourrure ou imprimé animal délicat",
-     "colors": [
-      "léopard",
-      "brun"
-     ],
-     "search_terms": "manteau fausse fourrure leopard femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Escarpins métallisés ou à détail bijou",
-     "colors": [
-      "doré",
-      "argenté"
-     ],
-     "search_terms": "escarpins metallises dores femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sandales à plateforme statement",
-     "colors": [
-      "or",
-      "noir"
-     ],
-     "search_terms": "sandales plateforme talon statement femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac à main rigide à poignée, forme sculpturale",
-     "colors": [
-      "rouge",
-      "doré",
-      "noir verni"
-     ],
-     "search_terms": "sac main poignee top handle sculptural"
-    },
-    {
-     "category": "bijoux",
-     "item": "Boucles d'oreilles XXL dorées",
-     "colors": [
-      "or"
-     ],
-     "search_terms": "boucles oreilles xxl dorees statement"
-    },
-    {
-     "category": "bijoux",
-     "item": "Collier plastron ou accumulation de perles",
-     "colors": [
-      "or",
-      "perle"
-     ],
-     "search_terms": "collier plastron perles statement femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Ceinture large à boucle dorée marquant la taille",
-     "colors": [
-      "noir",
-      "doré"
-     ],
-     "search_terms": "ceinture large boucle doree femme"
-    }
-   ]
-  },
-  {
-   "slug": "moto-boho-femme",
-   "name": "Moto Boho",
-   "gender": "femme",
-   "trend_score": 82,
-   "age_ranges": [
-    "18-25",
-    "26-35"
-   ],
-   "description": "L'hybride 2026 par excellence : la fluidité boho passée au filtre biker. Robe vaporeuse sous perfecto, franges qui tombent sur des boots de moto, daim caramel et cuir noir qui se répondent. Le romantisme seventies avec une colonne vertébrale rock.",
-   "vibe_keywords": [
-    "biker",
-    "franges",
-    "daim",
-    "fluide",
-    "rock",
-    "70s"
-   ],
-   "palette": [
-    "#6f4e37",
-    "#2b2b2b",
-    "#b8860b",
-    "#8b6f47"
-   ],
-   "icon_emoji": "🏍️",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Blouse folk brodée à manches amples",
-     "colors": [
-      "écru",
-      "caramel"
-     ],
-     "search_terms": "blouse folk brodee boheme femme"
-    },
-    {
-     "category": "haut",
-     "item": "Top en dentelle ou crochet ajusté",
-     "colors": [
-      "caramel",
-      "noir",
-      "ivoire"
-     ],
-     "search_terms": "top dentelle crochet femme boheme"
-    },
-    {
-     "category": "bas",
-     "item": "Jean flare taille basse légèrement délavé",
-     "colors": [
-      "bleu délavé",
-      "brun"
-     ],
-     "search_terms": "jean flare taille basse femme 70s"
-    },
-    {
-     "category": "bas",
-     "item": "Jupe longue fluide à imprimé foulard",
-     "colors": [
-      "rouille",
-      "brun",
-      "bordeaux"
-     ],
-     "search_terms": "jupe longue fluide imprime foulard femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe longue en mousseline vaporeuse, portée avec cuir",
-     "colors": [
-      "écru",
-      "terracotta"
-     ],
-     "search_terms": "robe longue mousseline boheme femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Perfecto en cuir noir légèrement usé",
-     "colors": [
-      "noir"
-     ],
-     "search_terms": "perfecto cuir noir femme biker"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste en daim à franges",
-     "colors": [
-      "caramel",
-      "cognac"
-     ],
-     "search_terms": "veste daim franges femme western"
-    },
-    {
-     "category": "chaussures",
-     "item": "Bottes de moto à boucles",
-     "colors": [
-      "noir",
-      "marron foncé"
-     ],
-     "search_terms": "bottes moto boucles cuir femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Santiags en cuir patiné",
-     "colors": [
-      "cognac",
-      "noir"
-     ],
-     "search_terms": "santiags cuir patine femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac hobo en daim à franges",
-     "colors": [
-      "caramel",
-      "brun"
-     ],
-     "search_terms": "sac hobo daim franges femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Sautoirs superposés et bijoux turquoise-argent",
-     "colors": [
-      "argent",
-      "turquoise"
-     ],
-     "search_terms": "sautoirs superposes turquoise argent femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Ceinture western à grosse boucle en métal",
-     "colors": [
-      "cuir brun",
-      "argent"
-     ],
-     "search_terms": "ceinture western boucle metal femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Lunettes de soleil aviateur teintées",
-     "colors": [
-      "doré",
-      "verres ambrés"
-     ],
-     "search_terms": "lunettes aviateur verres teintes retro"
-    }
-   ]
-  },
-  {
-   "slug": "safari-utility-femme",
-   "name": "Khaki Coded",
-   "gender": "femme",
-   "trend_score": 84,
-   "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
-   ],
-   "description": "L'utilitaire aventure vu par les podiums 2026, de Balmain à Isabel Marant : cargo, lin, gilets multipoches et kaki de la tête aux pieds. Pinterest parle d'« adventure-ready dressing » — une allure d'archéologue moderne, prête à partir mais parfaitement coupée.",
-   "vibe_keywords": [
-    "utilitaire",
-    "kaki",
-    "aventure",
-    "safari",
-    "fonctionnel"
-   ],
-   "palette": [
-    "#7a6a4f",
-    "#4a5238",
-    "#d2b48c",
-    "#3e3428"
-   ],
-   "icon_emoji": "🧭",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Chemise saharienne en lin à poches plaquées",
-     "colors": [
-      "kaki",
-      "sable"
-     ],
-     "search_terms": "chemise saharienne lin poches femme"
-    },
-    {
-     "category": "haut",
-     "item": "Débardeur côtelé simple porté sous gilet",
-     "colors": [
-      "écru",
-      "kaki clair"
-     ],
-     "search_terms": "debardeur cotele basique femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon cargo à coupe ajustée en toile",
-     "colors": [
-      "kaki",
-      "sable",
-      "olive"
-     ],
-     "search_terms": "pantalon cargo toile femme coupe droite"
-    },
-    {
-     "category": "bas",
-     "item": "Short en toile taille haute à revers",
-     "colors": [
-      "sable",
-      "kaki"
-     ],
-     "search_terms": "short toile taille haute safari femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe chemise kaki ceinturée à poches",
-     "colors": [
-      "kaki",
-      "beige"
-     ],
-     "search_terms": "robe chemise safari ceinturee femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste utilitaire multipoches en coton robuste",
-     "colors": [
-      "olive",
-      "beige"
-     ],
-     "search_terms": "veste utilitaire multipoches coton femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Gilet sans manches à poches, porté sur chemise ou robe",
-     "colors": [
-      "kaki",
-      "sable"
-     ],
-     "search_terms": "gilet sans manches poches utilitaire femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Bottines en cuir fauve à semelle crantée",
-     "colors": [
-      "fauve",
-      "brun"
-     ],
-     "search_terms": "bottines cuir fauve semelle crantee femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sandales plates en cuir naturel",
-     "colors": [
-      "cuir naturel"
-     ],
-     "search_terms": "sandales plates cuir naturel femme"
-    },
-    {
-     "category": "sac",
-     "item": "Besace en toile canvas et cuir ou sac banane utilitaire",
-     "colors": [
-      "beige",
-      "olive"
-     ],
-     "search_terms": "sac besace toile canvas cuir femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Bijoux dorés fins et discrets, médaille gravée",
-     "colors": [
-      "or"
-     ],
-     "search_terms": "collier medaille doree fine femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Ceinture en toile à boucle métal mat",
-     "colors": [
-      "kaki",
-      "brun"
-     ],
-     "search_terms": "ceinture toile boucle metal femme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Foulard imprimé noué au cou ou au sac",
-     "colors": [
-      "terracotta",
-      "écru"
-     ],
-     "search_terms": "foulard imprime carre soie coton"
-    }
-   ]
-  },
-  {
    "slug": "sporty-preppy-femme",
-   "name": "Sporty Preppy",
+   "name": "Blokette",
    "gender": "femme",
-   "trend_score": 80,
+   "trend_score": 70,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ],
    "description": "Le vestiaire collégial dopé au sport : jupe plissée et veste teddy, polo rétro et sneakers en daim, casquette portée avec des ballerines. Un mix tomboy-féminin qui sent le campus américain vintage et le club de tennis des années 80.",
    "vibe_keywords": [
-    "campus",
-    "tennis",
-    "rétro",
-    "tomboy",
-    "collégien"
+    "maillot de foot",
+    "jupe plissée",
+    "terrace",
+    "girly",
+    "rétro sport",
+    "socquettes"
    ],
    "palette": [
     "#1f3d2b",
@@ -9536,167 +6507,19 @@
    ]
   },
   {
-   "slug": "ete-sicilien-femme",
-   "name": "Été Sicilien",
-   "gender": "femme",
-   "trend_score": 76,
-   "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
-   ],
-   "description": "Le successeur passionné du coastal grandmother : imprimés majolique, rouge tomate, or et robes qui claquent au vent chaud. La dolce vita version 2026, sensuelle et solaire, entre marché sicilien, scooter et terrasse d'aperitivo.",
-   "vibe_keywords": [
-    "méditerranée",
-    "solaire",
-    "sensuel",
-    "majolique",
-    "dolce vita"
-   ],
-   "palette": [
-    "#c8102e",
-    "#f4c430",
-    "#1034a6",
-    "#f8f4e3"
-   ],
-   "icon_emoji": "🍋",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Top bustier à imprimé agrumes ou majolique",
-     "colors": [
-      "jaune citron",
-      "bleu",
-      "blanc"
-     ],
-     "search_terms": "top bustier imprime citron majolique femme"
-    },
-    {
-     "category": "haut",
-     "item": "Blouse blanche à épaules dénudées",
-     "colors": [
-      "blanc"
-     ],
-     "search_terms": "blouse blanche epaules denudees femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jupe midi à imprimé carreaux de faïence",
-     "colors": [
-      "bleu majolique",
-      "blanc",
-      "jaune"
-     ],
-     "search_terms": "jupe midi imprime majolique mediterraneen femme"
-    },
-    {
-     "category": "bas",
-     "item": "Short taille haute en lin",
-     "colors": [
-      "blanc",
-      "rouge"
-     ],
-     "search_terms": "short lin taille haute femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe longue rouge fluide à fines bretelles",
-     "colors": [
-      "rouge tomate",
-      "bordeaux"
-     ],
-     "search_terms": "robe longue rouge fluide ete femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe corset à imprimé floral méditerranéen",
-     "colors": [
-      "noir",
-      "rouge",
-      "fleuri"
-     ],
-     "search_terms": "robe corset imprime floral mediterraneen"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Gilet crocheté léger porté sur robe",
-     "colors": [
-      "écru",
-      "beurre"
-     ],
-     "search_terms": "gilet crochet leger femme ete"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sandales plates à lanières dorées",
-     "colors": [
-      "doré",
-      "cuir naturel"
-     ],
-     "search_terms": "sandales plates lanieres dorees femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Mules à petit talon",
-     "colors": [
-      "rouge",
-      "noir"
-     ],
-     "search_terms": "mules petit talon cuir femme"
-    },
-    {
-     "category": "sac",
-     "item": "Panier tressé raffiné à pompons ou détails cuir",
-     "colors": [
-      "paille naturelle"
-     ],
-     "search_terms": "sac panier tresse raffine cuir femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Créoles dorées XXL et collier corail",
-     "colors": [
-      "or",
-      "corail"
-     ],
-     "search_terms": "creoles dorees xxl collier corail"
-    },
-    {
-     "category": "accessoire",
-     "item": "Foulard imprimé noué dans les cheveux",
-     "colors": [
-      "rouge",
-      "jaune",
-      "bleu"
-     ],
-     "search_terms": "foulard cheveux imprime soie"
-    },
-    {
-     "category": "accessoire",
-     "item": "Lunettes de soleil œil-de-chat",
-     "colors": [
-      "noir",
-      "écaille"
-     ],
-     "search_terms": "lunettes soleil oeil de chat retro"
-    }
-   ]
-  },
-  {
    "slug": "goth-romantique-femme",
-   "name": "Goth Romantique",
+   "name": "Romantic Goth",
    "gender": "femme",
-   "trend_score": 74,
+   "trend_score": 72,
    "age_ranges": [
-    "18-25",
-    "26-35"
+    "18-25"
    ],
    "description": "L'esthétique « after-dark » annoncée par Pinterest : dentelle noire, velours, ongles jet black et romantisme sombre avec une touche de glamour glossy. Moins déguisement gothique que féminité nocturne — entre héroïne victorienne et sortie de concert.",
    "vibe_keywords": [
-    "sombre",
-    "dentelle",
+    "vamp",
+    "dentelle noire",
     "velours",
-    "victorien",
+    "gothique",
     "nocturne",
     "glamour"
    ],
@@ -9820,155 +6643,21 @@
    ]
   },
   {
-   "slug": "jelly-futurisme-femme",
-   "name": "Jelly Futurisme",
-   "gender": "femme",
-   "trend_score": 68,
-   "age_ranges": [
-    "18-25"
-   ],
-   "description": "L'opulence aquatique qui monte sur TikTok : matières irisées qui changent de couleur à la lumière, transparences gélifiées, perles baroques et accessoires translucides. Un futurisme doux inspiré des fonds marins, entre sirène et science-fiction pastel.",
-   "vibe_keywords": [
-    "irisé",
-    "aquatique",
-    "translucide",
-    "futuriste",
-    "sirène"
-   ],
-   "palette": [
-    "#4de8e8",
-    "#7fd8f7",
-    "#dfc5f2",
-    "#0a5c73"
-   ],
-   "icon_emoji": "🪼",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Top irisé changeant de couleur selon la lumière",
-     "colors": [
-      "bleu-vert irisé",
-      "nacre"
-     ],
-     "search_terms": "top irise holographique femme"
-    },
-    {
-     "category": "haut",
-     "item": "Haut en mesh transparent pastel superposé",
-     "colors": [
-      "lilas",
-      "bleu glacier"
-     ],
-     "search_terms": "top mesh transparent pastel femme"
-    },
-    {
-     "category": "bas",
-     "item": "Jupe en satin nacré fluide",
-     "colors": [
-      "bleu nacré",
-      "perle"
-     ],
-     "search_terms": "jupe satin nacre fluide femme"
-    },
-    {
-     "category": "bas",
-     "item": "Pantalon fluide à reflets holographiques",
-     "colors": [
-      "argent",
-      "bleu"
-     ],
-     "search_terms": "pantalon fluide holographique femme"
-    },
-    {
-     "category": "robe",
-     "item": "Robe drapée iridescente esprit sirène",
-     "colors": [
-      "turquoise",
-      "lilas irisé"
-     ],
-     "search_terms": "robe drapee iridescente sirene femme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste en vinyle translucide",
-     "colors": [
-      "transparent",
-      "bleu givré"
-     ],
-     "search_terms": "veste vinyle translucide transparente femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Jelly shoes ou sandales en PVC translucide",
-     "colors": [
-      "transparent",
-      "aqua"
-     ],
-     "search_terms": "jelly shoes sandales pvc translucide femme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sneakers argentées métallisées",
-     "colors": [
-      "argent"
-     ],
-     "search_terms": "sneakers argentees metallisees femme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac en PVC transparent ou résine colorée",
-     "colors": [
-      "transparent",
-      "bleu"
-     ],
-     "search_terms": "sac pvc transparent resine femme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Collier et boucles en perles baroques irrégulières",
-     "colors": [
-      "perle",
-      "nacre"
-     ],
-     "search_terms": "collier perles baroques irregulieres"
-    },
-    {
-     "category": "bijoux",
-     "item": "Bagues en résine translucide colorée",
-     "colors": [
-      "aqua",
-      "lilas"
-     ],
-     "search_terms": "bagues resine translucide colorees"
-    },
-    {
-     "category": "accessoire",
-     "item": "Pinces à cheveux nacrées ou coquillage",
-     "colors": [
-      "nacre",
-      "blanc"
-     ],
-     "search_terms": "pinces cheveux nacre coquillage"
-    }
-   ]
-  },
-  {
    "slug": "blokecore-homme",
    "name": "Blokecore",
    "gender": "homme",
-   "trend_score": 85,
+   "trend_score": 88,
    "age_ranges": [
     "18-25",
-    "26-35"
+    "25-30"
    ],
    "description": "La culture foot anglaise version Gen Z, amplifiée par l'année Coupe du Monde : maillot de foot vintage rentré dans un jean droit, sneakers terrace en daim et veste de survêtement rétro. L'uniforme décontracté des terrasses de pub, porté avec une nonchalance totalement assumée.",
    "vibe_keywords": [
     "football",
+    "maillot rétro",
     "terrace",
-    "rétro",
-    "pub",
-    "vintage",
-    "lad"
+    "adidas vintage",
+    "world cup 2026"
    ],
    "palette": [
     "#1e5631",
@@ -10101,10 +6790,10 @@
    "slug": "indie-sleaze-homme",
    "name": "Indie Sleaze",
    "gender": "homme",
-   "trend_score": 80,
+   "trend_score": 84,
    "age_ranges": [
     "18-25",
-    "26-35"
+    "25-30"
    ],
    "description": "Le revival rock 2008 côté hommes : jean skinny noir, veste militaire cintrée type Napoléon vue chez McQueen, t-shirt de groupe et boots pointues. La silhouette Libertines-Strokes qui vient concurrencer le baggy, photographiée au flash à deux heures du matin.",
    "vibe_keywords": [
@@ -10240,11 +6929,9 @@
    "slug": "tailoring-decontracte-homme",
    "name": "Tailoring Décontracté",
    "gender": "homme",
-   "trend_score": 80,
+   "trend_score": 74,
    "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ],
    "description": "L'élégance relâchée des podiums printemps-été 2026, de Dior à Auralee : costume fluide à épaule tombante, chemise déboutonnée sans cravate, mocassins pieds nus voire sandales de ville. Le tailleur qui a arrêté de se prendre au sérieux — habillé, jamais raide.",
    "vibe_keywords": [
@@ -10384,20 +7071,20 @@
   },
   {
    "slug": "poete-homme",
-   "name": "Poet-Core",
+   "name": "Poetcore",
    "gender": "homme",
-   "trend_score": 78,
+   "trend_score": 80,
    "age_ranges": [
     "18-25",
-    "26-35"
+    "25-30"
    ],
    "description": "Le nouveau visage de l'académique selon Pinterest : col roulé oversize, blazer vintage aux coudes marqués, sacoche pleine de livres et écharpe interminable. Une mélancolie littéraire et débraillée, mi-étudiant en lettres, mi-chanteur folk.",
    "vibe_keywords": [
-    "littéraire",
-    "mélancolique",
-    "vintage",
-    "bohème",
-    "intello"
+    "poetcore",
+    "col roulé oversize",
+    "blazer vintage",
+    "sacoche",
+    "littéraire"
    ],
    "palette": [
     "#35302a",
@@ -10529,10 +7216,10 @@
    "slug": "eclectic-grandpa-homme",
    "name": "Eclectic Grandpa",
    "gender": "homme",
-   "trend_score": 74,
+   "trend_score": 72,
    "age_ranges": [
     "18-25",
-    "26-35"
+    "25-30"
    ],
    "description": "Le style grand-père chiné avec goût : cardigan en grosse maille rétro, pantalon plissé taille haute, mocassins chunky et lunettes cerclées. Un art du dépareillé qui mélange les décennies — comme si toute la garde-robe venait d'un vide-grenier de qualité.",
    "vibe_keywords": [
@@ -10672,165 +7359,20 @@
    ]
   },
   {
-   "slug": "sporty-preppy-homme",
-   "name": "Sporty Preppy",
-   "gender": "homme",
-   "trend_score": 72,
-   "age_ranges": [
-    "18-25",
-    "26-35"
-   ],
-   "description": "Le prep passé par le vestiaire sportif : polo rugby à rayures larges, veste teddy en laine, sweat de fac délavé et sneakers tennis rétro. Le campus américain vintage, entre club de tennis des années 80 et gradins de match.",
-   "vibe_keywords": [
-    "campus",
-    "rugby",
-    "rétro",
-    "collégien",
-    "sportif"
-   ],
-   "palette": [
-    "#1f3d2b",
-    "#7a1f2b",
-    "#f5f0e1",
-    "#14213d"
-   ],
-   "icon_emoji": "🏉",
-   "key_pieces": [
-    {
-     "category": "haut",
-     "item": "Polo rugby à rayures larges et col blanc",
-     "colors": [
-      "vert et crème",
-      "bordeaux et marine"
-     ],
-     "search_terms": "polo rugby rayures larges homme"
-    },
-    {
-     "category": "haut",
-     "item": "Sweat universitaire à lettrage délavé",
-     "colors": [
-      "gris chiné",
-      "marine",
-      "bordeaux"
-     ],
-     "search_terms": "sweat universitaire lettrage vintage homme"
-    },
-    {
-     "category": "haut",
-     "item": "Polo tennis rétro à liseré",
-     "colors": [
-      "blanc cassé",
-      "vert"
-     ],
-     "search_terms": "polo tennis retro lisere homme"
-    },
-    {
-     "category": "bas",
-     "item": "Chino ample à revers",
-     "colors": [
-      "beige",
-      "kaki clair"
-     ],
-     "search_terms": "chino ample revers homme"
-    },
-    {
-     "category": "bas",
-     "item": "Short en toile au-dessus du genou",
-     "colors": [
-      "beige",
-      "marine"
-     ],
-     "search_terms": "short toile chino homme retro"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Veste teddy en laine à manches cuir",
-     "colors": [
-      "vert sapin et crème",
-      "marine"
-     ],
-     "search_terms": "veste teddy laine manches cuir homme"
-    },
-    {
-     "category": "veste-manteau",
-     "item": "Harrington en coton",
-     "colors": [
-      "beige",
-      "marine"
-     ],
-     "search_terms": "veste harrington coton homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Sneakers tennis rétro en cuir blanc",
-     "colors": [
-      "blanc",
-      "blanc et vert"
-     ],
-     "search_terms": "sneakers tennis retro cuir blanc homme"
-    },
-    {
-     "category": "chaussures",
-     "item": "Mocassins penny portés avec chaussettes hautes",
-     "colors": [
-      "cognac"
-     ],
-     "search_terms": "mocassins penny cuir homme"
-    },
-    {
-     "category": "sac",
-     "item": "Sac de sport en toile et cuir vintage",
-     "colors": [
-      "écru",
-      "marine"
-     ],
-     "search_terms": "sac sport toile cuir vintage homme"
-    },
-    {
-     "category": "bijoux",
-     "item": "Bracelet cordon ou gourmette fine",
-     "colors": [
-      "marine",
-      "argent"
-     ],
-     "search_terms": "bracelet cordon gourmette homme"
-    },
-    {
-     "category": "accessoire",
-     "item": "Casquette de baseball en laine",
-     "colors": [
-      "marine",
-      "vert"
-     ],
-     "search_terms": "casquette baseball laine vintage"
-    },
-    {
-     "category": "accessoire",
-     "item": "Chaussettes hautes à rayures portées visibles",
-     "colors": [
-      "blanc à rayures"
-     ],
-     "search_terms": "chaussettes hautes rayures sport retro"
-    }
-   ]
-  },
-  {
    "slug": "dandy-maximaliste-homme",
    "name": "Dandy Maximaliste",
    "gender": "homme",
-   "trend_score": 70,
+   "trend_score": 68,
    "age_ranges": [
-    "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ],
    "description": "Le retour de l'ornement au masculin : broches sur le revers (revival annoncé par Pinterest), foulards en soie, velours coloré et broderies vues sur les podiums SS26. L'homme qui ose le détail précieux et traite chaque tenue comme une déclaration.",
    "vibe_keywords": [
-    "ornement",
     "broche",
+    "maximaliste",
     "velours",
-    "excentrique",
-    "précieux"
+    "bijoux dorés",
+    "excentrique"
    ],
    "palette": [
     "#4b0082",
@@ -10965,11 +7507,10 @@
    "slug": "marin-pecheur-homme",
    "name": "Fisherman Core",
    "gender": "homme",
-   "trend_score": 72,
+   "trend_score": 74,
    "age_ranges": [
     "18-25",
-    "26-35",
-    "36+"
+    "25-30"
    ],
    "description": "Le vestiaire des quais réinterprété, poussé par Pinterest et les podiums : gros pull irlandais torsadé, ciré, bonnet docker et sandales de pêcheur l'été. Une masculinité tranquille faite de matières qui se bonifient avec l'âge, zéro logo.",
    "vibe_keywords": [
@@ -11100,6 +7641,1957 @@
       "gris"
      ],
      "search_terms": "echarpe grosse maille laine homme"
+    }
+   ]
+  },
+  {
+   "slug": "downtown-girl-femme",
+   "name": "Downtown Girl",
+   "gender": "femme",
+   "trend_score": 76,
+   "age_ranges": [
+    "18-25"
+   ],
+   "description": "La citadine cool qui traîne entre cafés, friperies et concerts, casque sur les oreilles. Un mélange de grunge 2000s et de féminité nonchalante, dans une palette sombre de bruns, gris et bordeaux. Tout a l'air chiné, rien n'a l'air neuf.",
+   "vibe_keywords": [
+    "citadin",
+    "friperie",
+    "musique",
+    "nonchalant",
+    "vintage",
+    "café"
+   ],
+   "palette": [
+    "#3B3A38",
+    "#6B5D4F",
+    "#8A8578",
+    "#1E1D1B",
+    "#B0A99C"
+   ],
+   "icon_emoji": "🎧",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "baby tee graphique à imprimé groupe de musique",
+     "colors": [
+      "gris délavé",
+      "noir"
+     ],
+     "search_terms": "baby tee graphique vintage band"
+    },
+    {
+     "category": "haut",
+     "item": "pull oversize en maille chinée",
+     "colors": [
+      "brun",
+      "gris"
+     ],
+     "search_terms": "pull oversize maille vintage femme"
+    },
+    {
+     "category": "bas",
+     "item": "jean droit taille basse délavé",
+     "colors": [
+      "bleu délavé"
+     ],
+     "search_terms": "jean droit taille basse délavé femme"
+    },
+    {
+     "category": "bas",
+     "item": "mini-jupe écossaise à carreaux",
+     "colors": [
+      "bordeaux",
+      "gris"
+     ],
+     "search_terms": "mini jupe plaid carreaux écossais"
+    },
+    {
+     "category": "robe",
+     "item": "robe nuisette en satin portée sur un tee-shirt",
+     "colors": [
+      "noir",
+      "chocolat"
+     ],
+     "search_terms": "robe nuisette satin superposition"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "veste en cuir oversize d'allure vintage",
+     "colors": [
+      "noir",
+      "marron"
+     ],
+     "search_terms": "veste cuir oversize vintage femme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "sweat zippé gris à capuche",
+     "colors": [
+      "gris chiné"
+     ],
+     "search_terms": "sweat zippé capuche gris femme"
+    },
+    {
+     "category": "chaussures",
+     "item": "bottines chunky en cuir noir à semelle crantée",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "bottines plateforme cuir noir semelle crantée"
+    },
+    {
+     "category": "chaussures",
+     "item": "baskets montantes en toile",
+     "colors": [
+      "noir",
+      "écru"
+     ],
+     "search_terms": "baskets montantes toile femme"
+    },
+    {
+     "category": "sac",
+     "item": "tote bag en toile épaisse",
+     "colors": [
+      "écru",
+      "kaki"
+     ],
+     "search_terms": "tote bag toile canvas"
+    },
+    {
+     "category": "bijoux",
+     "item": "anneaux argentés épais et bagues superposées",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "bagues argent chunky superposition"
+    },
+    {
+     "category": "accessoire",
+     "item": "casque audio arceau porté autour du cou",
+     "colors": [
+      "noir",
+      "argenté"
+     ],
+     "search_terms": "casque audio arceau rétro"
+    }
+   ]
+  },
+  {
+   "slug": "acubi-femme",
+   "name": "Acubi",
+   "gender": "femme",
+   "trend_score": 64,
+   "age_ranges": [
+    "18-25"
+   ],
+   "description": "Le minimalisme coréen version streetwear : silhouettes amples en bas, ajustées en haut, dans un dégradé de gris, beige et olive. Une allure futuriste et discrète à la fois, née de la scène mode de Séoul et amplifiée par TikTok.",
+   "vibe_keywords": [
+    "coréen",
+    "minimal",
+    "streetwear",
+    "neutre",
+    "épuré",
+    "futuriste"
+   ],
+   "palette": [
+    "#C7C3BC",
+    "#8E8B86",
+    "#5A5752",
+    "#E8E5DF",
+    "#2F2E2C"
+   ],
+   "icon_emoji": "🩶",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "débardeur asymétrique ajusté",
+     "colors": [
+      "gris",
+      "écru"
+     ],
+     "search_terms": "top asymétrique une épaule minimal"
+    },
+    {
+     "category": "haut",
+     "item": "tee-shirt manches longues près du corps à coutures apparentes",
+     "colors": [
+      "gris clair",
+      "taupe"
+     ],
+     "search_terms": "top manches longues coutures contrastées"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon cargo très large taille basse",
+     "colors": [
+      "gris",
+      "olive"
+     ],
+     "search_terms": "pantalon cargo large taille basse femme"
+    },
+    {
+     "category": "bas",
+     "item": "maxi jupe droite en toile ou denim",
+     "colors": [
+      "gris",
+      "denim brut"
+     ],
+     "search_terms": "maxi jupe longue droite denim"
+    },
+    {
+     "category": "robe",
+     "item": "robe longue moulante minimaliste sans coutures visibles",
+     "colors": [
+      "gris",
+      "noir"
+     ],
+     "search_terms": "robe longue moulante minimaliste"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "veste zippée courte et ajustée",
+     "colors": [
+      "gris",
+      "beige"
+     ],
+     "search_terms": "veste zippée courte ajustée y2k minimal"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "blouson en nylon léger coupe boxy",
+     "colors": [
+      "gris acier",
+      "noir"
+     ],
+     "search_terms": "blouson nylon boxy unisexe"
+    },
+    {
+     "category": "chaussures",
+     "item": "baskets chunky à semelle épaisse",
+     "colors": [
+      "blanc cassé",
+      "gris"
+     ],
+     "search_terms": "baskets chunky semelle épaisse"
+    },
+    {
+     "category": "chaussures",
+     "item": "mocassins à plateforme",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "mocassins plateforme chunky femme"
+    },
+    {
+     "category": "sac",
+     "item": "sac hobo souple porté épaule",
+     "colors": [
+      "gris",
+      "noir"
+     ],
+     "search_terms": "sac hobo minimaliste souple"
+    },
+    {
+     "category": "bijoux",
+     "item": "boucles d'oreilles argentées sculpturales",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "boucles oreilles argent sculptural minimal"
+    },
+    {
+     "category": "accessoire",
+     "item": "lunettes étroites rectangulaires",
+     "colors": [
+      "noir",
+      "gris fumé"
+     ],
+     "search_terms": "lunettes rectangulaires fines futuristes"
+    }
+   ]
+  },
+  {
+   "slug": "fairy-grunge-femme",
+   "name": "Fairy Grunge",
+   "gender": "femme",
+   "trend_score": 58,
+   "age_ranges": [
+    "18-25"
+   ],
+   "description": "La rencontre du féérique et du grunge : tulle vaporeux et résille déchirée, ailes de papillon et grosses bottes. Une esthétique de forêt enchantée passée au filtre Tumblr, portée par des superpositions infinies de mailles usées.",
+   "vibe_keywords": [
+    "féérique",
+    "forêt",
+    "superposition",
+    "usé",
+    "éthéré",
+    "alternatif"
+   ],
+   "palette": [
+    "#7A8471",
+    "#4A4458",
+    "#A99EB5",
+    "#3B3B33",
+    "#D8CDBE"
+   ],
+   "icon_emoji": "🧚",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "top en résille porté sous un tee-shirt délavé",
+     "colors": [
+      "noir",
+      "vert mousse"
+     ],
+     "search_terms": "top résille superposition grunge"
+    },
+    {
+     "category": "haut",
+     "item": "cardigan en maille ajourée d'aspect usé",
+     "colors": [
+      "gris",
+      "lavande passé"
+     ],
+     "search_terms": "cardigan maille ajourée oversize grunge"
+    },
+    {
+     "category": "bas",
+     "item": "jupe longue asymétrique en mousseline à ourlet brut",
+     "colors": [
+      "vert forêt",
+      "gris"
+     ],
+     "search_terms": "jupe longue asymétrique mousseline fée"
+    },
+    {
+     "category": "bas",
+     "item": "jean large déchiré taille basse",
+     "colors": [
+      "délavé",
+      "gris"
+     ],
+     "search_terms": "jean baggy déchiré grunge"
+    },
+    {
+     "category": "robe",
+     "item": "robe babydoll vaporeuse à bretelles fines",
+     "colors": [
+      "blanc cassé",
+      "mauve"
+     ],
+     "search_terms": "robe babydoll vaporeuse vintage"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "gilet long en grosse maille de style chiné",
+     "colors": [
+      "brun",
+      "vert"
+     ],
+     "search_terms": "gilet long grosse maille vintage"
+    },
+    {
+     "category": "chaussures",
+     "item": "bottes à plateforme à lacets",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "bottes plateforme lacets grunge"
+    },
+    {
+     "category": "chaussures",
+     "item": "ballerines usées portées avec jambières",
+     "colors": [
+      "noir",
+      "crème"
+     ],
+     "search_terms": "ballerines souples jambières maille"
+    },
+    {
+     "category": "sac",
+     "item": "besace en patchwork de tissus",
+     "colors": [
+      "multicolore passé"
+     ],
+     "search_terms": "sac besace patchwork bohème"
+    },
+    {
+     "category": "bijoux",
+     "item": "colliers à breloques papillons et fées superposés",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "collier breloque papillon fée argent"
+    },
+    {
+     "category": "accessoire",
+     "item": "mitaines longues en maille",
+     "colors": [
+      "gris",
+      "noir"
+     ],
+     "search_terms": "mitaines longues maille grunge"
+    },
+    {
+     "category": "accessoire",
+     "item": "jambières en tricot froncées sur les chevilles",
+     "colors": [
+      "crème",
+      "gris"
+     ],
+     "search_terms": "jambières tricot leg warmers"
+    }
+   ]
+  },
+  {
+   "slug": "light-academia-femme",
+   "name": "Light Academia",
+   "gender": "femme",
+   "trend_score": 56,
+   "age_ranges": [
+    "18-25",
+    "26-35"
+   ],
+   "description": "La sœur lumineuse de la dark academia : bibliothèques baignées de soleil, crème, camel et écru. Chemises à lavallière, mailles fines et plis soignés pour une érudition douce et optimiste.",
+   "vibe_keywords": [
+    "studieux",
+    "lumineux",
+    "crème",
+    "littéraire",
+    "classique",
+    "doux"
+   ],
+   "palette": [
+    "#EDE6D6",
+    "#C9B896",
+    "#A67C52",
+    "#F5F1E8",
+    "#6B5B45"
+   ],
+   "icon_emoji": "📜",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "chemise blanche à col lavallière",
+     "colors": [
+      "blanc",
+      "ivoire"
+     ],
+     "search_terms": "chemise col lavallière blanche femme"
+    },
+    {
+     "category": "haut",
+     "item": "pull fin col V porté sur chemise",
+     "colors": [
+      "crème",
+      "camel"
+     ],
+     "search_terms": "pull col V fin superposition chemise"
+    },
+    {
+     "category": "haut",
+     "item": "gilet sans manches en maille torsadée",
+     "colors": [
+      "écru",
+      "beige"
+     ],
+     "search_terms": "gilet sans manches maille torsadée"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon large à pinces",
+     "colors": [
+      "beige",
+      "sable"
+     ],
+     "search_terms": "pantalon large pinces taille haute beige"
+    },
+    {
+     "category": "bas",
+     "item": "jupe midi plissée",
+     "colors": [
+      "crème",
+      "camel"
+     ],
+     "search_terms": "jupe midi plissée beige"
+    },
+    {
+     "category": "robe",
+     "item": "robe chemise en lin ceinturée",
+     "colors": [
+      "écru",
+      "beige clair"
+     ],
+     "search_terms": "robe chemise lin ceinturée midi"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "blazer croisé écru",
+     "colors": [
+      "écru",
+      "crème"
+     ],
+     "search_terms": "blazer croisé écru femme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "trench léger camel",
+     "colors": [
+      "camel"
+     ],
+     "search_terms": "trench camel classique femme"
+    },
+    {
+     "category": "chaussures",
+     "item": "mocassins en cuir à mors",
+     "colors": [
+      "cognac",
+      "marron"
+     ],
+     "search_terms": "mocassins cuir mors femme"
+    },
+    {
+     "category": "chaussures",
+     "item": "babies en cuir à brides",
+     "colors": [
+      "marron",
+      "noir"
+     ],
+     "search_terms": "babies mary jane cuir brides"
+    },
+    {
+     "category": "sac",
+     "item": "sac cartable en cuir cognac",
+     "colors": [
+      "cognac"
+     ],
+     "search_terms": "sac cartable cuir vintage"
+    },
+    {
+     "category": "bijoux",
+     "item": "montre fine à bracelet doré",
+     "colors": [
+      "doré"
+     ],
+     "search_terms": "montre fine dorée minimaliste"
+    },
+    {
+     "category": "accessoire",
+     "item": "foulard en soie noué au cou ou au sac",
+     "colors": [
+      "crème",
+      "motifs discrets"
+     ],
+     "search_terms": "foulard soie carré vintage"
+    }
+   ]
+  },
+  {
+   "slug": "rockstar-girlfriend-femme",
+   "name": "Rockstar Girlfriend",
+   "gender": "femme",
+   "trend_score": 62,
+   "age_ranges": [
+    "18-25"
+   ],
+   "description": "Backstage à 3 h du matin : tee de groupe volé à son mec, slim noir, fausse fourrure et lunettes noires en pleine nuit. Une nonchalance rock magnétique, cousine glamour de l'indie sleaze.",
+   "vibe_keywords": [
+    "rock",
+    "backstage",
+    "nocturne",
+    "cuir",
+    "effronté",
+    "vintage"
+   ],
+   "palette": [
+    "#0F0E0E",
+    "#5C1A1A",
+    "#7D7A76",
+    "#C0BDB8",
+    "#2E2B29"
+   ],
+   "icon_emoji": "🖤",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "tee-shirt de groupe vintage délavé coupe ajustée",
+     "colors": [
+      "noir délavé",
+      "gris"
+     ],
+     "search_terms": "tee shirt band vintage délavé"
+    },
+    {
+     "category": "haut",
+     "item": "top en dentelle noire à fines bretelles",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "caraco dentelle noire"
+    },
+    {
+     "category": "bas",
+     "item": "jean slim noir usé",
+     "colors": [
+      "noir délavé"
+     ],
+     "search_terms": "jean slim noir usé femme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon en cuir ou simili droit",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "pantalon simili cuir noir femme"
+    },
+    {
+     "category": "robe",
+     "item": "mini-robe noire moulante portée sous perfecto",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "mini robe noire moulante"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "perfecto en cuir cintré",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "perfecto cuir cintré femme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "manteau en fausse fourrure porté sur tenue de soirée",
+     "colors": [
+      "noir",
+      "brun"
+     ],
+     "search_terms": "manteau fausse fourrure vintage"
+    },
+    {
+     "category": "chaussures",
+     "item": "santiags noires en cuir",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "santiags cuir noir femme"
+    },
+    {
+     "category": "chaussures",
+     "item": "bottines à talon effilé",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "bottines talon aiguille cuir"
+    },
+    {
+     "category": "sac",
+     "item": "sac baguette en cuir noir",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "sac baguette cuir noir vintage"
+    },
+    {
+     "category": "bijoux",
+     "item": "colliers superposés argentés à pendentifs croix",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "colliers superposés croix argent rock"
+    },
+    {
+     "category": "accessoire",
+     "item": "lunettes de soleil oversize portées de nuit",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "lunettes soleil oversize noires rock"
+    },
+    {
+     "category": "accessoire",
+     "item": "ceinture cloutée en cuir",
+     "colors": [
+      "noir",
+      "argenté"
+     ],
+     "search_terms": "ceinture cloutée cuir rock"
+    }
+   ]
+  },
+  {
+   "slug": "dark-feminine-femme",
+   "name": "Dark Feminine",
+   "gender": "femme",
+   "trend_score": 64,
+   "age_ranges": [
+    "18-25",
+    "26-35"
+   ],
+   "description": "La féminité comme un pouvoir : satin noir, bordeaux profond, silhouettes sculptées et regard assumé. Moins girly que la coquette, plus magnétique que le glamour classique — l'énergie femme fatale de Pinterest.",
+   "vibe_keywords": [
+    "femme fatale",
+    "magnétique",
+    "satin",
+    "sombre",
+    "sensuel",
+    "puissant"
+   ],
+   "palette": [
+    "#151317",
+    "#4B1F2E",
+    "#7A2E3F",
+    "#2E2A2E",
+    "#8B8288"
+   ],
+   "icon_emoji": "🥀",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "corset structuré porté en top",
+     "colors": [
+      "noir",
+      "bordeaux"
+     ],
+     "search_terms": "corset top structuré noir"
+    },
+    {
+     "category": "haut",
+     "item": "body à col bardot manches longues",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "body col bardot manches longues"
+    },
+    {
+     "category": "bas",
+     "item": "jupe crayon fendue taille haute",
+     "colors": [
+      "noir",
+      "bordeaux"
+     ],
+     "search_terms": "jupe crayon fendue taille haute"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon cigarette taille haute",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "pantalon cigarette taille haute noir"
+    },
+    {
+     "category": "robe",
+     "item": "robe longue en satin fendue à fines bretelles",
+     "colors": [
+      "noir",
+      "bordeaux"
+     ],
+     "search_terms": "robe satin fendue slip dress"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "blazer cintré à épaules marquées",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "blazer cintré épaulettes femme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "trench long en cuir ou simili",
+     "colors": [
+      "noir",
+      "brun foncé"
+     ],
+     "search_terms": "trench long simili cuir femme"
+    },
+    {
+     "category": "chaussures",
+     "item": "escarpins pointus à talon fin",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "escarpins pointus talon aiguille noirs"
+    },
+    {
+     "category": "chaussures",
+     "item": "bottes hautes moulantes à talon",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "cuissardes bottes hautes talon noires"
+    },
+    {
+     "category": "sac",
+     "item": "sac à main structuré à fermoir doré",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "sac main structuré fermoir doré"
+    },
+    {
+     "category": "bijoux",
+     "item": "boucles d'oreilles pendantes dorées",
+     "colors": [
+      "doré"
+     ],
+     "search_terms": "boucles pendantes dorées statement"
+    },
+    {
+     "category": "accessoire",
+     "item": "gants longs en satin",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "gants longs satin soirée"
+    }
+   ]
+  },
+  {
+   "slug": "model-off-duty-femme",
+   "name": "Model Off Duty",
+   "gender": "femme",
+   "trend_score": 62,
+   "age_ranges": [
+    "18-25",
+    "26-35"
+   ],
+   "description": "La dégaine des mannequins entre deux castings : tank blanc, jean brut, blazer volé aux hommes et lunettes noires. Zéro effort apparent, proportions parfaites — le uniform cool des it-girls new-yorkaises.",
+   "vibe_keywords": [
+    "effortless",
+    "cool",
+    "urbain",
+    "basiques",
+    "oversize",
+    "it-girl"
+   ],
+   "palette": [
+    "#1E1E1E",
+    "#7A7266",
+    "#C9C2B6",
+    "#4E4A44",
+    "#EFEAE2"
+   ],
+   "icon_emoji": "🕶️",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "débardeur blanc côtelé",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "débardeur tank blanc côtelé"
+    },
+    {
+     "category": "haut",
+     "item": "chemise oversize à rayures fines",
+     "colors": [
+      "blanc",
+      "bleu clair"
+     ],
+     "search_terms": "chemise oversize rayures masculine femme"
+    },
+    {
+     "category": "bas",
+     "item": "jean droit brut taille mi-haute",
+     "colors": [
+      "denim brut"
+     ],
+     "search_terms": "jean droit brut coupe masculine femme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon de tailleur large fluide",
+     "colors": [
+      "gris anthracite",
+      "noir"
+     ],
+     "search_terms": "pantalon tailleur large fluide femme"
+    },
+    {
+     "category": "robe",
+     "item": "robe nuisette en soie sous veste oversize",
+     "colors": [
+      "noir",
+      "champagne"
+     ],
+     "search_terms": "slip dress soie minimaliste"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "blazer oversize de coupe masculine",
+     "colors": [
+      "noir",
+      "gris"
+     ],
+     "search_terms": "blazer oversize masculin femme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "manteau long en laine droit",
+     "colors": [
+      "camel",
+      "gris anthracite"
+     ],
+     "search_terms": "manteau long laine droit oversize"
+    },
+    {
+     "category": "chaussures",
+     "item": "baskets basses rétro en cuir",
+     "colors": [
+      "blanc",
+      "vert"
+     ],
+     "search_terms": "baskets basses rétro cuir blanches"
+    },
+    {
+     "category": "chaussures",
+     "item": "boots plates en cuir à bout carré",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "boots plates cuir bout carré"
+    },
+    {
+     "category": "sac",
+     "item": "grand cabas en cuir souple",
+     "colors": [
+      "noir",
+      "cognac"
+     ],
+     "search_terms": "grand cabas cuir souple tote"
+    },
+    {
+     "category": "bijoux",
+     "item": "fines créoles dorées",
+     "colors": [
+      "doré"
+     ],
+     "search_terms": "créoles fines dorées"
+    },
+    {
+     "category": "accessoire",
+     "item": "lunettes de soleil noires oversize",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "lunettes soleil noires oversize carrées"
+    },
+    {
+     "category": "accessoire",
+     "item": "écharpe XXL en laine jetée sur l'épaule",
+     "colors": [
+      "gris",
+      "beige"
+     ],
+     "search_terms": "écharpe XXL laine oversize"
+    }
+   ]
+  },
+  {
+   "slug": "tenniscore-femme",
+   "name": "Tenniscore",
+   "gender": "femme",
+   "trend_score": 55,
+   "age_ranges": [
+    "18-25",
+    "26-35"
+   ],
+   "description": "Le country club sans le country club : jupes plissées blanches, polos cintrés, pulls à liserés jetés sur les épaules. Une allure sportive et préppy, aussi à l'aise en terrasse que sur le court.",
+   "vibe_keywords": [
+    "tennis",
+    "sportif",
+    "blanc",
+    "preppy",
+    "estival",
+    "frais"
+   ],
+   "palette": [
+    "#FFFFFF",
+    "#2F5233",
+    "#C7D9C5",
+    "#F2EFE6",
+    "#1F3A24"
+   ],
+   "icon_emoji": "🎾",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "polo blanc cintré",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "polo blanc cintré femme"
+    },
+    {
+     "category": "haut",
+     "item": "débardeur côtelé blanc",
+     "colors": [
+      "blanc",
+      "écru"
+     ],
+     "search_terms": "débardeur côtelé blanc sport"
+    },
+    {
+     "category": "haut",
+     "item": "pull col V à liserés porté sur les épaules",
+     "colors": [
+      "crème",
+      "vert"
+     ],
+     "search_terms": "pull cricket col V liserés"
+    },
+    {
+     "category": "bas",
+     "item": "jupe plissée de tennis",
+     "colors": [
+      "blanc",
+      "vert"
+     ],
+     "search_terms": "jupe plissée tennis blanche"
+    },
+    {
+     "category": "bas",
+     "item": "short taille haute en toile blanche",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "short taille haute toile blanc"
+    },
+    {
+     "category": "robe",
+     "item": "robe de tennis ajustée à jupe évasée",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "robe tennis ajustée sport"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "veste de survêtement rétro zippée",
+     "colors": [
+      "blanc",
+      "vert forêt"
+     ],
+     "search_terms": "veste survêtement rétro zippée"
+    },
+    {
+     "category": "chaussures",
+     "item": "baskets basses blanches en cuir",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "baskets tennis cuir blanches rétro"
+    },
+    {
+     "category": "sac",
+     "item": "sac de sport en toile porté épaule",
+     "colors": [
+      "écru",
+      "vert"
+     ],
+     "search_terms": "sac sport toile rétro"
+    },
+    {
+     "category": "bijoux",
+     "item": "bracelet rivière de strass",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "bracelet tennis strass argenté"
+    },
+    {
+     "category": "accessoire",
+     "item": "socquettes blanches à revers",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "socquettes blanches revers sport"
+    },
+    {
+     "category": "accessoire",
+     "item": "visière ou casquette blanche",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "visière casquette blanche tennis"
+    }
+   ]
+  },
+  {
+   "slug": "quiet-luxury-femme",
+   "name": "Quiet Luxury",
+   "gender": "femme",
+   "trend_score": 72,
+   "age_ranges": [
+    "26-35",
+    "18-25"
+   ],
+   "description": "Le luxe qui ne dit pas son nom : cachemire, soie, laine, coupes impeccables et zéro logo. Une richesse chuchotée en camel, ivoire et gris — l'anti-fast-fashion devenu idéal Pinterest.",
+   "vibe_keywords": [
+    "discret",
+    "cachemire",
+    "sans logo",
+    "raffiné",
+    "neutre",
+    "intemporel"
+   ],
+   "palette": [
+    "#EAE4DA",
+    "#B7A99A",
+    "#6E6259",
+    "#2E2A26",
+    "#D6CFC4"
+   ],
+   "icon_emoji": "🤍",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "pull col rond en cachemire ou laine fine",
+     "colors": [
+      "ivoire",
+      "camel"
+     ],
+     "search_terms": "pull cachemire col rond femme"
+    },
+    {
+     "category": "haut",
+     "item": "chemise en soie fluide",
+     "colors": [
+      "ivoire",
+      "gris perle"
+     ],
+     "search_terms": "chemise soie fluide femme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon de tailleur fluide à pli marqué",
+     "colors": [
+      "gris",
+      "camel"
+     ],
+     "search_terms": "pantalon tailleur fluide pli femme"
+    },
+    {
+     "category": "bas",
+     "item": "jupe midi crayon en laine",
+     "colors": [
+      "gris anthracite",
+      "beige"
+     ],
+     "search_terms": "jupe midi crayon laine"
+    },
+    {
+     "category": "robe",
+     "item": "robe fourreau minimaliste en maille",
+     "colors": [
+      "camel",
+      "noir"
+     ],
+     "search_terms": "robe fourreau maille minimaliste"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "blazer en laine parfaitement coupé",
+     "colors": [
+      "gris",
+      "marine"
+     ],
+     "search_terms": "blazer laine coupe impeccable femme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "manteau long en laine camel",
+     "colors": [
+      "camel"
+     ],
+     "search_terms": "manteau long laine camel femme"
+    },
+    {
+     "category": "chaussures",
+     "item": "mocassins en cuir souple",
+     "colors": [
+      "noir",
+      "cognac"
+     ],
+     "search_terms": "mocassins cuir souple femme"
+    },
+    {
+     "category": "chaussures",
+     "item": "escarpins slingback à petit talon",
+     "colors": [
+      "beige",
+      "noir"
+     ],
+     "search_terms": "escarpins slingback talon moyen"
+    },
+    {
+     "category": "sac",
+     "item": "sac porté main en cuir grainé sans logo",
+     "colors": [
+      "noir",
+      "taupe"
+     ],
+     "search_terms": "sac cuir grainé structuré sans logo"
+    },
+    {
+     "category": "bijoux",
+     "item": "boucles d'oreilles en or discrètes",
+     "colors": [
+      "doré"
+     ],
+     "search_terms": "boucles oreilles or discrètes puces"
+    },
+    {
+     "category": "accessoire",
+     "item": "ceinture fine en cuir à boucle discrète",
+     "colors": [
+      "noir",
+      "cognac"
+     ],
+     "search_terms": "ceinture fine cuir boucle discrète"
+    },
+    {
+     "category": "accessoire",
+     "item": "carré de soie uni ou à motif sobre",
+     "colors": [
+      "ivoire",
+      "camel"
+     ],
+     "search_terms": "carré soie foulard sobre"
+    }
+   ]
+  },
+  {
+   "slug": "cyber-y2k-femme",
+   "name": "Cyber Y2K",
+   "gender": "femme",
+   "trend_score": 54,
+   "age_ranges": [
+    "18-25"
+   ],
+   "description": "Le futur tel qu'on l'imaginait en 2001 : argenté chromé, holographique, lunettes bouclier et cargo taille basse. La face futuriste du Y2K, plus matrix que pop, ressuscitée par la vague tech de la gen Z.",
+   "vibe_keywords": [
+    "futuriste",
+    "chromé",
+    "holographique",
+    "2000s",
+    "cyber",
+    "métallisé"
+   ],
+   "palette": [
+    "#B5B8BF",
+    "#66D1E0",
+    "#D96BC8",
+    "#1B1B24",
+    "#EDEDF2"
+   ],
+   "icon_emoji": "🪩",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "top métallisé asymétrique",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "top métallisé asymétrique argenté"
+    },
+    {
+     "category": "haut",
+     "item": "baby tee à imprimé futuriste",
+     "colors": [
+      "gris",
+      "bleu glacier"
+     ],
+     "search_terms": "baby tee imprimé futuriste y2k"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon cargo taille basse à sangles",
+     "colors": [
+      "gris",
+      "noir"
+     ],
+     "search_terms": "cargo taille basse sangles y2k"
+    },
+    {
+     "category": "bas",
+     "item": "mini-jupe métallisée",
+     "colors": [
+      "argenté",
+      "rose métallisé"
+     ],
+     "search_terms": "mini jupe métallisée argentée"
+    },
+    {
+     "category": "robe",
+     "item": "mini-robe holographique",
+     "colors": [
+      "irisé",
+      "argenté"
+     ],
+     "search_terms": "robe holographique irisée mini"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "doudoune courte brillante",
+     "colors": [
+      "argenté",
+      "noir"
+     ],
+     "search_terms": "doudoune courte métallisée brillante"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "bomber en nylon irisé",
+     "colors": [
+      "gris irisé"
+     ],
+     "search_terms": "bomber nylon irisé futuriste"
+    },
+    {
+     "category": "chaussures",
+     "item": "baskets chunky argentées",
+     "colors": [
+      "argenté",
+      "blanc"
+     ],
+     "search_terms": "baskets chunky argentées métallisées"
+    },
+    {
+     "category": "chaussures",
+     "item": "bottes moulantes métallisées",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "bottes métallisées argentées"
+    },
+    {
+     "category": "sac",
+     "item": "mini sac d'épaule métallisé",
+     "colors": [
+      "argenté",
+      "rose"
+     ],
+     "search_terms": "mini sac épaule métallisé y2k"
+    },
+    {
+     "category": "bijoux",
+     "item": "bijoux chromés sculpturaux",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "bijoux chrome sculptural argent"
+    },
+    {
+     "category": "accessoire",
+     "item": "lunettes bouclier étroites teintées",
+     "colors": [
+      "bleu",
+      "fumé"
+     ],
+     "search_terms": "lunettes bouclier étroites y2k"
+    },
+    {
+     "category": "accessoire",
+     "item": "ceinture chaîne portée sur les hanches",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "ceinture chaîne hanches y2k"
+    }
+   ]
+  },
+  {
+   "slug": "european-summer-femme",
+   "name": "European Summer",
+   "gender": "femme",
+   "trend_score": 66,
+   "age_ranges": [
+    "18-25",
+    "26-35"
+   ],
+   "description": "L'été fantasmé des vacances méditerranéennes : lin blanc, robes fluides, panier en osier et sandales plates sur les pavés. L'esthétique Amalfi-Santorin qui inonde Pinterest chaque printemps.",
+   "vibe_keywords": [
+    "méditerranée",
+    "lin",
+    "vacances",
+    "solaire",
+    "fluide",
+    "dolce vita"
+   ],
+   "palette": [
+    "#F5EFE0",
+    "#2E5FA3",
+    "#E8B94E",
+    "#C24B33",
+    "#8FA98F"
+   ],
+   "icon_emoji": "🍋",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "top dos nu en lin",
+     "colors": [
+      "blanc",
+      "écru"
+     ],
+     "search_terms": "top dos nu lin été"
+    },
+    {
+     "category": "haut",
+     "item": "chemise en lin blanche oversize portée ouverte",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "chemise lin blanche oversize plage"
+    },
+    {
+     "category": "bas",
+     "item": "short taille haute en lin",
+     "colors": [
+      "écru",
+      "sable"
+     ],
+     "search_terms": "short lin taille haute femme"
+    },
+    {
+     "category": "bas",
+     "item": "jupe longue fluide imprimée",
+     "colors": [
+      "bleu",
+      "blanc"
+     ],
+     "search_terms": "jupe longue fluide imprimé méditerranéen"
+    },
+    {
+     "category": "robe",
+     "item": "robe longue en lin blanche à bretelles",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "robe longue lin blanche été"
+    },
+    {
+     "category": "robe",
+     "item": "robe midi à imprimé vichy ou citrons",
+     "colors": [
+      "bleu",
+      "jaune"
+     ],
+     "search_terms": "robe midi imprimé vichy citrons"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "gilet léger en maille de coton porté sur les épaules",
+     "colors": [
+      "écru",
+      "bleu ciel"
+     ],
+     "search_terms": "gilet maille coton léger été"
+    },
+    {
+     "category": "chaussures",
+     "item": "sandales plates en cuir à lanières",
+     "colors": [
+      "cognac",
+      "naturel"
+     ],
+     "search_terms": "sandales plates cuir lanières"
+    },
+    {
+     "category": "chaussures",
+     "item": "espadrilles compensées",
+     "colors": [
+      "écru",
+      "naturel"
+     ],
+     "search_terms": "espadrilles compensées toile"
+    },
+    {
+     "category": "sac",
+     "item": "panier en osier ou raphia",
+     "colors": [
+      "naturel"
+     ],
+     "search_terms": "sac panier osier raphia plage"
+    },
+    {
+     "category": "bijoux",
+     "item": "bijoux dorés à pendentifs coquillages",
+     "colors": [
+      "doré"
+     ],
+     "search_terms": "collier coquillage doré été"
+    },
+    {
+     "category": "accessoire",
+     "item": "foulard noué dans les cheveux",
+     "colors": [
+      "bleu",
+      "imprimé"
+     ],
+     "search_terms": "foulard cheveux imprimé été"
+    },
+    {
+     "category": "accessoire",
+     "item": "lunettes de soleil ovales rétro",
+     "colors": [
+      "écaille",
+      "noir"
+     ],
+     "search_terms": "lunettes soleil ovales rétro"
+    }
+   ]
+  },
+  {
+   "slug": "opium-style-homme",
+   "name": "Opium Style",
+   "gender": "homme",
+   "trend_score": 76,
+   "age_ranges": [
+    "18-25"
+   ],
+   "description": "Aesthetic sombre née de la scène rap d'Atlanta, entre goth, punk et streetwear futuriste. Tout-noir, silhouettes contrastées — slim stacké ou volume oversize — cuir, argent et attitude nocturne. Le vestiaire des concerts et de la nuit, radicalement monochrome.",
+   "vibe_keywords": [
+    "sombre",
+    "nocturne",
+    "cuir",
+    "argenté",
+    "monochrome",
+    "rage"
+   ],
+   "palette": [
+    "#000000",
+    "#1A1A1A",
+    "#3D3D3D",
+    "#C0C0C0",
+    "#5C0A0A"
+   ],
+   "icon_emoji": "🖤",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "tee-shirt noir oversize à graphisme délavé",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "tee shirt noir oversize graphique delave"
+    },
+    {
+     "category": "haut",
+     "item": "hoodie noir court et boxy",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "hoodie court boxy noir homme"
+    },
+    {
+     "category": "haut",
+     "item": "débardeur côtelé noir près du corps",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "debardeur cotele noir homme"
+    },
+    {
+     "category": "bas",
+     "item": "jean noir skinny stacké sur la chaussure",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "jean skinny noir stacke homme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon cargo noir ample à poches",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "pantalon cargo noir baggy homme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon en cuir ou simili noir",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "pantalon cuir noir homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "perfecto en cuir noir oversize",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "perfecto cuir noir oversize homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "doudoune noire courte volumineuse",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "doudoune courte noire oversize homme"
+    },
+    {
+     "category": "chaussures",
+     "item": "bottes moto en cuir noir à bout carré",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "bottes moto cuir noir bout carre homme"
+    },
+    {
+     "category": "chaussures",
+     "item": "sneakers montantes noires chunky",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "sneakers montantes chunky noires homme"
+    },
+    {
+     "category": "bijoux",
+     "item": "bagues argentées épaisses portées empilées",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "bagues argent epaisses homme lot"
+    },
+    {
+     "category": "bijoux",
+     "item": "chaîne argentée avec pendentif croix",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "collier chaine pendentif croix argent homme"
+    },
+    {
+     "category": "accessoire",
+     "item": "lunettes de soleil noires étroites rectangulaires",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "lunettes soleil rectangulaires etroites noires"
+    },
+    {
+     "category": "sac",
+     "item": "sacoche crossbody noire compacte",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "sacoche crossbody noire homme"
+    }
+   ]
+  },
+  {
+   "slug": "pinterest-boy-homme",
+   "name": "Pinterest Boy",
+   "gender": "homme",
+   "trend_score": 70,
+   "age_ranges": [
+    "18-25"
+   ],
+   "description": "Le garçon dont le feed semble sorti d'un moodboard : basiques vintage soignés, maille rétro, jean droit délavé, tote bag et collier de perles. Une esthétique douce et ultra-curée née sur TikTok et Pinterest, entre soft boy et friperie chic.",
+   "vibe_keywords": [
+    "curé",
+    "vintage",
+    "doux",
+    "friperie",
+    "moodboard",
+    "effortless"
+   ],
+   "palette": [
+    "#F5F0E8",
+    "#8B9DAF",
+    "#4A5D4E",
+    "#C4B49A",
+    "#2E2E2E"
+   ],
+   "icon_emoji": "📌",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "tee-shirt blanc uni col rond, porté seul ou en layering",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "tee shirt blanc uni col rond homme"
+    },
+    {
+     "category": "haut",
+     "item": "chemise rayée oversize portée ouverte",
+     "colors": [
+      "bleu",
+      "blanc"
+     ],
+     "search_terms": "chemise rayee oversize homme"
+    },
+    {
+     "category": "haut",
+     "item": "pull vintage en maille à col rond",
+     "colors": [
+      "écru",
+      "vert forêt",
+      "marron"
+     ],
+     "search_terms": "pull vintage maille col rond homme"
+    },
+    {
+     "category": "haut",
+     "item": "polo rétro en maille fine",
+     "colors": [
+      "écru",
+      "bleu marine"
+     ],
+     "search_terms": "polo maille retro homme"
+    },
+    {
+     "category": "bas",
+     "item": "jean droit délavé clair coupe ample",
+     "colors": [
+      "bleu clair"
+     ],
+     "search_terms": "jean droit delave clair homme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon large plissé en toile",
+     "colors": [
+      "beige",
+      "gris"
+     ],
+     "search_terms": "pantalon large plisse beige homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "veste chore en toile de coton",
+     "colors": [
+      "beige",
+      "bleu marine"
+     ],
+     "search_terms": "veste chore toile coton homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "blouson vintage en daim",
+     "colors": [
+      "marron",
+      "camel"
+     ],
+     "search_terms": "blouson daim vintage homme"
+    },
+    {
+     "category": "chaussures",
+     "item": "sneakers rétro basses en daim",
+     "colors": [
+      "marron",
+      "vert",
+      "bleu"
+     ],
+     "search_terms": "sneakers retro basses daim"
+    },
+    {
+     "category": "chaussures",
+     "item": "mocassins en cuir noir",
+     "colors": [
+      "noir"
+     ],
+     "search_terms": "mocassins cuir noir homme"
+    },
+    {
+     "category": "sac",
+     "item": "tote bag en toile épaisse",
+     "colors": [
+      "écru",
+      "beige"
+     ],
+     "search_terms": "tote bag toile epaisse"
+    },
+    {
+     "category": "bijoux",
+     "item": "collier de perles courtes",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "collier perles homme"
+    },
+    {
+     "category": "accessoire",
+     "item": "bonnet court en maille porté haut",
+     "colors": [
+      "gris",
+      "noir",
+      "écru"
+     ],
+     "search_terms": "bonnet court maille homme"
+    },
+    {
+     "category": "accessoire",
+     "item": "casquette vintage délavée",
+     "colors": [
+      "bleu délavé",
+      "beige"
+     ],
+     "search_terms": "casquette vintage delavee"
+    }
+   ]
+  },
+  {
+   "slug": "soft-boy-homme",
+   "name": "Soft Boy",
+   "gender": "homme",
+   "trend_score": 66,
+   "age_ranges": [
+    "18-25"
+   ],
+   "description": "Une masculinité douce et créative : cardigans moelleux, rayures, tons pastel et terreux, coupes amples et confortables. Née sur TikTok, l'aesthetic évolue en 2026 vers des tons plus terreux — mousse, tabac — et des vestes barn ou chore.",
+   "vibe_keywords": [
+    "doux",
+    "pastel",
+    "moelleux",
+    "créatif",
+    "sensible",
+    "confort"
+   ],
+   "palette": [
+    "#EDE7DC",
+    "#B8C9D9",
+    "#D9C9B8",
+    "#94A68C",
+    "#6B6B6B"
+   ],
+   "icon_emoji": "🧸",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "cardigan oversize en maille douce",
+     "colors": [
+      "écru",
+      "beige",
+      "vert mousse"
+     ],
+     "search_terms": "cardigan oversize maille douce homme"
+    },
+    {
+     "category": "haut",
+     "item": "tee-shirt rayé à manches longues",
+     "colors": [
+      "blanc",
+      "bleu",
+      "marron"
+     ],
+     "search_terms": "tee shirt raye manches longues homme"
+    },
+    {
+     "category": "haut",
+     "item": "sweat oversize pastel",
+     "colors": [
+      "bleu ciel",
+      "lavande",
+      "écru"
+     ],
+     "search_terms": "sweat oversize pastel homme"
+    },
+    {
+     "category": "haut",
+     "item": "chemise légère à carreaux portée ouverte",
+     "colors": [
+      "bleu",
+      "beige"
+     ],
+     "search_terms": "chemise carreaux legere homme"
+    },
+    {
+     "category": "bas",
+     "item": "jean ample délavé clair",
+     "colors": [
+      "bleu clair"
+     ],
+     "search_terms": "jean ample delave clair homme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon en velours côtelé",
+     "colors": [
+      "camel",
+      "vert mousse",
+      "tabac"
+     ],
+     "search_terms": "pantalon velours cotele homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "veste en denim délavé",
+     "colors": [
+      "bleu clair"
+     ],
+     "search_terms": "veste denim delave homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "barn jacket en toile doublée",
+     "colors": [
+      "marron",
+      "kaki"
+     ],
+     "search_terms": "barn jacket toile homme"
+    },
+    {
+     "category": "chaussures",
+     "item": "sneakers en toile blanches",
+     "colors": [
+      "blanc"
+     ],
+     "search_terms": "sneakers toile blanches"
+    },
+    {
+     "category": "chaussures",
+     "item": "sneakers rétro en daim colorées",
+     "colors": [
+      "vert",
+      "bleu",
+      "beige"
+     ],
+     "search_terms": "sneakers retro daim colorees"
+    },
+    {
+     "category": "sac",
+     "item": "sac messenger en toile",
+     "colors": [
+      "beige",
+      "kaki"
+     ],
+     "search_terms": "sac messenger toile homme"
+    },
+    {
+     "category": "bijoux",
+     "item": "bagues fines argentées",
+     "colors": [
+      "argenté"
+     ],
+     "search_terms": "bagues fines argent homme"
+    },
+    {
+     "category": "accessoire",
+     "item": "bonnet en maille pastel",
+     "colors": [
+      "bleu ciel",
+      "écru"
+     ],
+     "search_terms": "bonnet maille pastel"
+    },
+    {
+     "category": "accessoire",
+     "item": "lunettes rondes à monture fine",
+     "colors": [
+      "doré",
+      "argenté"
+     ],
+     "search_terms": "lunettes rondes monture fine"
     }
    ]
   }

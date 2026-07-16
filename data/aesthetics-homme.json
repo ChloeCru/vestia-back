@@ -1,0 +1,519 @@
+{
+ "sources": [
+  "https://onpointfresh.com/types-of-aesthetics/",
+  "https://newsroom.pinterest.com/news/pinterest-predicts-nonconformity-self-preservation-and-escapism-drive-21-trends-for-2026/",
+  "https://wwd.com/fashion-news/fashion-trends/pinterest-2026-trends-cool-blue-glamoratti-poetcore-fashion-1238385199/",
+  "https://fuga-studios.com/en/blogs/journal/opium-fashion-2025-the-ultimate-guide-to-gen-zs-mysterious-dark-style-trend",
+  "https://snkrdunk.com/en/magazine/2024/12/17/opium-style-a-guide-to-the-edgy-fashion-trend/",
+  "https://www.whowhatwear.com/fashion/trends/indie-sleaze-trend-2026",
+  "https://theconversation.com/indie-sleaze-a-brief-fashion-history-from-messy-rebellion-to-mainstream-revival-282793",
+  "https://onpointfresh.com/stockholm-style-aesthetic/",
+  "https://www.tiktok.com/discover/stockholm-style-for-men",
+  "https://www.tiktok.com/discover/clean-boy-outfit",
+  "https://thefashionflare.org/clean-boy-aesthetic-a-complete-guide-2025-edition/",
+  "https://goelmbrands.com/blogs/news/quiet-luxury-mens-fashion-guide-2026",
+  "https://vogueadria.com/old-money-style-guide/",
+  "https://www.soccer.com/guide/blokecore-fashion-guide-world-cup-2026-jersey",
+  "https://footycult.com/journal/what-is-blokecore",
+  "https://www.insidehook.com/style/fisherman-core-explained",
+  "https://www.stylerave.com/fisherman-aesthetic-summer-fashion-trend/",
+  "https://www.washingtonpost.com/business/2026/01/18/genz-millennial-core-y2k-aesthetic/",
+  "https://www.whowhatwear.com/fashion/trends/western-trend-2026",
+  "https://www.mensminimal.com/softboy-aesthetic-style-guide/",
+  "https://glance.com/us/blogs/glanceai/fashion/softboy-aesthetic-style-guide",
+  "https://www.cnn.com/2026/01/15/style/what-men-will-be-wearing-in-2026",
+  "https://pausemag.co.uk/2025/12/mens-fashion-trends-2026-street-style-nightlife-aesthetics-modern-menswear/",
+  "https://aesthetics.fandom.com/wiki/Techwear",
+  "https://techwearstorm.com/pages/the-future-of-techwear-trends-and-predictions",
+  "https://www.stylearcade.com/blog/mens-fashion-week-fall-winter-2026-27-trend-report"
+ ],
+ "keep": [
+  {
+   "slug": "old-money-homme",
+   "trend_score": 78,
+   "age_ranges": ["18-25", "25-30"],
+   "new_keywords": ["quiet luxury", "héritage", "cachemire", "intemporel", "discrétion"]
+  },
+  {
+   "slug": "parisien-homme",
+   "trend_score": 58,
+   "age_ranges": ["25-30"]
+  },
+  {
+   "slug": "casual-chic-homme",
+   "trend_score": 80,
+   "age_ranges": ["18-25", "25-30"],
+   "rename": "Clean Fit",
+   "new_keywords": ["clean fit", "soigné", "basiques premium", "minimal", "effortless"]
+  },
+  {
+   "slug": "preppy-homme",
+   "trend_score": 64,
+   "age_ranges": ["18-25", "25-30"],
+   "new_keywords": ["ivy league", "ralph lauren aesthetic", "rugby", "campus", "classique"]
+  },
+  {
+   "slug": "dark-academia-homme",
+   "trend_score": 60,
+   "age_ranges": ["18-25"]
+  },
+  {
+   "slug": "minimaliste-homme",
+   "trend_score": 58,
+   "age_ranges": ["25-30"]
+  },
+  {
+   "slug": "scandinave-homme",
+   "trend_score": 74,
+   "age_ranges": ["18-25", "25-30"],
+   "rename": "Stockholm Style",
+   "new_keywords": ["stockholm style", "neutres", "superposition", "ample", "maille fine"]
+  },
+  {
+   "slug": "riviera-homme",
+   "trend_score": 74,
+   "age_ranges": ["25-30"]
+  },
+  {
+   "slug": "boheme-homme",
+   "trend_score": 62,
+   "age_ranges": ["25-30"]
+  },
+  {
+   "slug": "vintage-70s-homme",
+   "trend_score": 68,
+   "age_ranges": ["18-25", "25-30"]
+  },
+  {
+   "slug": "safari-homme",
+   "trend_score": 82,
+   "age_ranges": ["18-25", "25-30"],
+   "rename": "Khaki Coded",
+   "new_keywords": ["kaki", "utilitaire", "aventure", "poches", "terreux"]
+  },
+  {
+   "slug": "western-homme",
+   "trend_score": 72,
+   "age_ranges": ["18-25", "25-30"],
+   "new_keywords": ["cowboycore", "denim", "daim", "franges", "héritage"]
+  },
+  {
+   "slug": "workwear-homme",
+   "trend_score": 78,
+   "age_ranges": ["18-25", "25-30"],
+   "new_keywords": ["carhartt style", "chore jacket", "canvas", "double genou", "patine"]
+  },
+  {
+   "slug": "streetwear-homme",
+   "trend_score": 70,
+   "age_ranges": ["18-25"]
+  },
+  {
+   "slug": "gorpcore-homme",
+   "trend_score": 72,
+   "age_ranges": ["18-25", "25-30"]
+  },
+  {
+   "slug": "y2k-homme",
+   "trend_score": 70,
+   "age_ranges": ["18-25"]
+  },
+  {
+   "slug": "grunge-homme",
+   "trend_score": 56,
+   "age_ranges": ["18-25"]
+  },
+  {
+   "slug": "athleisure-homme",
+   "trend_score": 60,
+   "age_ranges": ["18-25", "25-30"]
+  },
+  {
+   "slug": "techwear-homme",
+   "trend_score": 45,
+   "age_ranges": ["18-25"]
+  },
+  {
+   "slug": "rock-homme",
+   "trend_score": 66,
+   "age_ranges": ["18-25", "25-30"],
+   "rename": "Rockstar",
+   "new_keywords": ["rockstar", "cuir", "skinny", "band tee vintage", "scène"]
+  },
+  {
+   "slug": "vintage-90s-homme",
+   "trend_score": 64,
+   "age_ranges": ["18-25", "25-30"]
+  },
+  {
+   "slug": "avant-garde-homme",
+   "trend_score": 62,
+   "age_ranges": ["18-25", "25-30"],
+   "rename": "Archive Fashion",
+   "new_keywords": ["archive", "déconstruit", "pièces rares", "designer vintage", "silhouette"]
+  },
+  {
+   "slug": "skate-homme",
+   "trend_score": 66,
+   "age_ranges": ["18-25"],
+   "rename": "Skater",
+   "new_keywords": ["skater", "baggy", "graphique", "vulcanisé", "DIY"]
+  },
+  {
+   "slug": "hip-hop-homme",
+   "trend_score": 58,
+   "age_ranges": ["18-25"],
+   "rename": "90s Hip-Hop",
+   "new_keywords": ["90s hip hop", "baggy", "varsity", "boots jaunes", "or"]
+  },
+  {
+   "slug": "artsy-homme",
+   "trend_score": 72,
+   "age_ranges": ["18-25"],
+   "rename": "Downtown Boy",
+   "new_keywords": ["downtown", "indie", "friperie", "créatif", "urbain"]
+  },
+  {
+   "slug": "blokecore-homme",
+   "trend_score": 88,
+   "age_ranges": ["18-25", "25-30"],
+   "new_keywords": ["football", "maillot rétro", "terrace", "adidas vintage", "world cup 2026"]
+  },
+  {
+   "slug": "indie-sleaze-homme",
+   "trend_score": 84,
+   "age_ranges": ["18-25", "25-30"]
+  },
+  {
+   "slug": "tailoring-decontracte-homme",
+   "trend_score": 74,
+   "age_ranges": ["25-30"]
+  },
+  {
+   "slug": "poete-homme",
+   "trend_score": 80,
+   "age_ranges": ["18-25", "25-30"],
+   "rename": "Poetcore",
+   "new_keywords": ["poetcore", "col roulé oversize", "blazer vintage", "sacoche", "littéraire"]
+  },
+  {
+   "slug": "eclectic-grandpa-homme",
+   "trend_score": 72,
+   "age_ranges": ["18-25", "25-30"]
+  },
+  {
+   "slug": "dandy-maximaliste-homme",
+   "trend_score": 68,
+   "age_ranges": ["25-30"],
+   "new_keywords": ["broche", "maximaliste", "velours", "bijoux dorés", "excentrique"]
+  },
+  {
+   "slug": "marin-pecheur-homme",
+   "trend_score": 74,
+   "age_ranges": ["18-25", "25-30"]
+  }
+ ],
+ "drop": [
+  "businesswear-homme",
+  "coastal-homme",
+  "mod-homme",
+  "punk-homme",
+  "e-boy-homme",
+  "normcore-homme",
+  "utility-homme",
+  "sporty-preppy-homme"
+ ],
+ "new": [
+  {
+   "slug": "opium-style-homme",
+   "name": "Opium Style",
+   "gender": "homme",
+   "trend_score": 76,
+   "age_ranges": ["18-25"],
+   "description": "Aesthetic sombre née de la scène rap d'Atlanta, entre goth, punk et streetwear futuriste. Tout-noir, silhouettes contrastées — slim stacké ou volume oversize — cuir, argent et attitude nocturne. Le vestiaire des concerts et de la nuit, radicalement monochrome.",
+   "vibe_keywords": ["sombre", "nocturne", "cuir", "argenté", "monochrome", "rage"],
+   "palette": ["#000000", "#1A1A1A", "#3D3D3D", "#C0C0C0", "#5C0A0A"],
+   "icon_emoji": "🖤",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "tee-shirt noir oversize à graphisme délavé",
+     "colors": ["noir"],
+     "search_terms": "tee shirt noir oversize graphique delave"
+    },
+    {
+     "category": "haut",
+     "item": "hoodie noir court et boxy",
+     "colors": ["noir"],
+     "search_terms": "hoodie court boxy noir homme"
+    },
+    {
+     "category": "haut",
+     "item": "débardeur côtelé noir près du corps",
+     "colors": ["noir"],
+     "search_terms": "debardeur cotele noir homme"
+    },
+    {
+     "category": "bas",
+     "item": "jean noir skinny stacké sur la chaussure",
+     "colors": ["noir"],
+     "search_terms": "jean skinny noir stacke homme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon cargo noir ample à poches",
+     "colors": ["noir"],
+     "search_terms": "pantalon cargo noir baggy homme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon en cuir ou simili noir",
+     "colors": ["noir"],
+     "search_terms": "pantalon cuir noir homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "perfecto en cuir noir oversize",
+     "colors": ["noir"],
+     "search_terms": "perfecto cuir noir oversize homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "doudoune noire courte volumineuse",
+     "colors": ["noir"],
+     "search_terms": "doudoune courte noire oversize homme"
+    },
+    {
+     "category": "chaussures",
+     "item": "bottes moto en cuir noir à bout carré",
+     "colors": ["noir"],
+     "search_terms": "bottes moto cuir noir bout carre homme"
+    },
+    {
+     "category": "chaussures",
+     "item": "sneakers montantes noires chunky",
+     "colors": ["noir"],
+     "search_terms": "sneakers montantes chunky noires homme"
+    },
+    {
+     "category": "bijoux",
+     "item": "bagues argentées épaisses portées empilées",
+     "colors": ["argenté"],
+     "search_terms": "bagues argent epaisses homme lot"
+    },
+    {
+     "category": "bijoux",
+     "item": "chaîne argentée avec pendentif croix",
+     "colors": ["argenté"],
+     "search_terms": "collier chaine pendentif croix argent homme"
+    },
+    {
+     "category": "accessoire",
+     "item": "lunettes de soleil noires étroites rectangulaires",
+     "colors": ["noir"],
+     "search_terms": "lunettes soleil rectangulaires etroites noires"
+    },
+    {
+     "category": "sac",
+     "item": "sacoche crossbody noire compacte",
+     "colors": ["noir"],
+     "search_terms": "sacoche crossbody noire homme"
+    }
+   ]
+  },
+  {
+   "slug": "pinterest-boy-homme",
+   "name": "Pinterest Boy",
+   "gender": "homme",
+   "trend_score": 70,
+   "age_ranges": ["18-25"],
+   "description": "Le garçon dont le feed semble sorti d'un moodboard : basiques vintage soignés, maille rétro, jean droit délavé, tote bag et collier de perles. Une esthétique douce et ultra-curée née sur TikTok et Pinterest, entre soft boy et friperie chic.",
+   "vibe_keywords": ["curé", "vintage", "doux", "friperie", "moodboard", "effortless"],
+   "palette": ["#F5F0E8", "#8B9DAF", "#4A5D4E", "#C4B49A", "#2E2E2E"],
+   "icon_emoji": "📌",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "tee-shirt blanc uni col rond, porté seul ou en layering",
+     "colors": ["blanc"],
+     "search_terms": "tee shirt blanc uni col rond homme"
+    },
+    {
+     "category": "haut",
+     "item": "chemise rayée oversize portée ouverte",
+     "colors": ["bleu", "blanc"],
+     "search_terms": "chemise rayee oversize homme"
+    },
+    {
+     "category": "haut",
+     "item": "pull vintage en maille à col rond",
+     "colors": ["écru", "vert forêt", "marron"],
+     "search_terms": "pull vintage maille col rond homme"
+    },
+    {
+     "category": "haut",
+     "item": "polo rétro en maille fine",
+     "colors": ["écru", "bleu marine"],
+     "search_terms": "polo maille retro homme"
+    },
+    {
+     "category": "bas",
+     "item": "jean droit délavé clair coupe ample",
+     "colors": ["bleu clair"],
+     "search_terms": "jean droit delave clair homme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon large plissé en toile",
+     "colors": ["beige", "gris"],
+     "search_terms": "pantalon large plisse beige homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "veste chore en toile de coton",
+     "colors": ["beige", "bleu marine"],
+     "search_terms": "veste chore toile coton homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "blouson vintage en daim",
+     "colors": ["marron", "camel"],
+     "search_terms": "blouson daim vintage homme"
+    },
+    {
+     "category": "chaussures",
+     "item": "sneakers rétro basses en daim",
+     "colors": ["marron", "vert", "bleu"],
+     "search_terms": "sneakers retro basses daim"
+    },
+    {
+     "category": "chaussures",
+     "item": "mocassins en cuir noir",
+     "colors": ["noir"],
+     "search_terms": "mocassins cuir noir homme"
+    },
+    {
+     "category": "sac",
+     "item": "tote bag en toile épaisse",
+     "colors": ["écru", "beige"],
+     "search_terms": "tote bag toile epaisse"
+    },
+    {
+     "category": "bijoux",
+     "item": "collier de perles courtes",
+     "colors": ["blanc"],
+     "search_terms": "collier perles homme"
+    },
+    {
+     "category": "accessoire",
+     "item": "bonnet court en maille porté haut",
+     "colors": ["gris", "noir", "écru"],
+     "search_terms": "bonnet court maille homme"
+    },
+    {
+     "category": "accessoire",
+     "item": "casquette vintage délavée",
+     "colors": ["bleu délavé", "beige"],
+     "search_terms": "casquette vintage delavee"
+    }
+   ]
+  },
+  {
+   "slug": "soft-boy-homme",
+   "name": "Soft Boy",
+   "gender": "homme",
+   "trend_score": 66,
+   "age_ranges": ["18-25"],
+   "description": "Une masculinité douce et créative : cardigans moelleux, rayures, tons pastel et terreux, coupes amples et confortables. Née sur TikTok, l'aesthetic évolue en 2026 vers des tons plus terreux — mousse, tabac — et des vestes barn ou chore.",
+   "vibe_keywords": ["doux", "pastel", "moelleux", "créatif", "sensible", "confort"],
+   "palette": ["#EDE7DC", "#B8C9D9", "#D9C9B8", "#94A68C", "#6B6B6B"],
+   "icon_emoji": "🧸",
+   "key_pieces": [
+    {
+     "category": "haut",
+     "item": "cardigan oversize en maille douce",
+     "colors": ["écru", "beige", "vert mousse"],
+     "search_terms": "cardigan oversize maille douce homme"
+    },
+    {
+     "category": "haut",
+     "item": "tee-shirt rayé à manches longues",
+     "colors": ["blanc", "bleu", "marron"],
+     "search_terms": "tee shirt raye manches longues homme"
+    },
+    {
+     "category": "haut",
+     "item": "sweat oversize pastel",
+     "colors": ["bleu ciel", "lavande", "écru"],
+     "search_terms": "sweat oversize pastel homme"
+    },
+    {
+     "category": "haut",
+     "item": "chemise légère à carreaux portée ouverte",
+     "colors": ["bleu", "beige"],
+     "search_terms": "chemise carreaux legere homme"
+    },
+    {
+     "category": "bas",
+     "item": "jean ample délavé clair",
+     "colors": ["bleu clair"],
+     "search_terms": "jean ample delave clair homme"
+    },
+    {
+     "category": "bas",
+     "item": "pantalon en velours côtelé",
+     "colors": ["camel", "vert mousse", "tabac"],
+     "search_terms": "pantalon velours cotele homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "veste en denim délavé",
+     "colors": ["bleu clair"],
+     "search_terms": "veste denim delave homme"
+    },
+    {
+     "category": "veste-manteau",
+     "item": "barn jacket en toile doublée",
+     "colors": ["marron", "kaki"],
+     "search_terms": "barn jacket toile homme"
+    },
+    {
+     "category": "chaussures",
+     "item": "sneakers en toile blanches",
+     "colors": ["blanc"],
+     "search_terms": "sneakers toile blanches"
+    },
+    {
+     "category": "chaussures",
+     "item": "sneakers rétro en daim colorées",
+     "colors": ["vert", "bleu", "beige"],
+     "search_terms": "sneakers retro daim colorees"
+    },
+    {
+     "category": "sac",
+     "item": "sac messenger en toile",
+     "colors": ["beige", "kaki"],
+     "search_terms": "sac messenger toile homme"
+    },
+    {
+     "category": "bijoux",
+     "item": "bagues fines argentées",
+     "colors": ["argenté"],
+     "search_terms": "bagues fines argent homme"
+    },
+    {
+     "category": "accessoire",
+     "item": "bonnet en maille pastel",
+     "colors": ["bleu ciel", "écru"],
+     "search_terms": "bonnet maille pastel"
+    },
+    {
+     "category": "accessoire",
+     "item": "lunettes rondes à monture fine",
+     "colors": ["doré", "argenté"],
+     "search_terms": "lunettes rondes monture fine"
+    }
+   ]
+  }
+ ]
+}
