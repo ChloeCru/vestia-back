@@ -8,6 +8,9 @@ class Settings(BaseSettings):
 
     supabase_url: str
     supabase_anon_key: str
+    # Clé service_role : contourne la RLS. Sert uniquement aux écritures
+    # serveur sur le cache partagé `products`. Ne jamais l'exposer au client.
+    supabase_service_key: str = ""
     gemini_api_key: str = ""
     gemini_model: str = "gemini-2.5-flash"
     pinterest_app_id: str = ""

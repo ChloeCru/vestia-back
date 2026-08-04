@@ -1,4 +1,5 @@
 import asyncio
+import logging
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
@@ -6,9 +7,11 @@ import httpx
 from fastapi import APIRouter, Depends, HTTPException, Query
 from supabase import Client
 
-from app.deps import get_user_client
+from app.deps import get_admin_client, get_user_client
 from app.services.categories import belongs_to
 from app.services.shops import BROWSER_HEADERS, search_brand, supported_slugs
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/products", tags=["products"])
 
@@ -163,7 +166,7 @@ async def _resolve(
 
         for brand, query, products in fetched:
             if products:
-                found[(brand["id"], query)] = _store(client, brand["id"], query, products)
+                found[(brand["id"], query)] = _store(brand["id"], query, products)
 
     empty = [
         b["id"] for b in brands if not any(found.get((b["id"], q)) for q in queries)
@@ -226,7 +229,9 @@ def _cached(
     return dict(out)
 
 
-def _store(client: Client, brand_id: str, query: str, fetched: list[dict]) -> list[dict]:
+def _store(brand_id: str, query: str, fetched: list[dict]) -> list[dict]:
+    """Écrit le cache partagé avec la clé service_role : `products` est en
+    lecture seule pour les utilisateurs, seul le serveur l'alimente."""
     rows = [
         {
             "brand_id": brand_id,
@@ -243,10 +248,14 @@ def _store(client: Client, brand_id: str, query: str, fetched: list[dict]) -> li
     ]
     try:
         return (
-            client.table("products")
+            get_admin_client()
+            .table("products")
             .upsert(rows, on_conflict="brand_id,query,external_id")
             .execute()
             .data
         )
     except Exception:  # cache best-effort : si l'écriture échoue, on sert quand même
+        # ...mais on le trace, sinon un cache cassé passe inaperçu et on
+        # re-scrape les marques à chaque requête.
+        logger.warning("cache produits non écrit (marque %s, requête %r)", brand_id, query)
         return rows
